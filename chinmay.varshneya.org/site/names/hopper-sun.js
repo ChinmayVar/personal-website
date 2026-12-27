@@ -1,0 +1,43 @@
+CV.add("hopper-sun",{gl:1,font:"Gloock",bg:"#2b1f17",ink:"#f6ead4",hint:"Drag the sunlight around the room. Click to pull the shade.",pics:(c,s)=>["/pics/hopper-"+(c/s<1.3?"tall":"wide")+".webp"],make(c){const{w:s,h:v,G:h,tall:p}=c,e=p?{x0:-2.75,x1:2.95,yf:-2.35,yc:4.6,D:12,V:5.9,z0:.7,z1:2.9,y0:-1.5,y1:2.9,e:.075,tw:4.9,ih:1.667}:{x0:-5.1,x1:5.5,yf:-1.72,yc:4.2,D:14,V:11.6,z0:1,z1:4.6,y0:-.9,y1:3,e:.11,tw:8.7,ih:.769},x=s/e.V,N=p?0:.12,Y=e.D/(e.D-e.e),F=CV.name(c,{x:s/2-e.tw*x*Y/2+N*x,w:e.tw*x*Y,y:v*.5-(p?1.5:.9)*x,h:(p?3:1.8)*x,lead:.96,track:p?0:.004}),m=Math.min(2,c.k),j=CV.canvas(s*m,v*m),d=j.getContext("2d");d.scale(m,m),d.fillStyle="#fff",F.draw(d);const w=CV.sdf(j,m),$=h.tex(w.d,{w:w.w,h:w.h}),A=h.tex(c.pics[0]),E=t=>Object.entries(t).map(([a,n])=>`const float ${a}=${n.toFixed(3)};`).join(""),R=h.prog(`uniform sampler2D E,A;uniform vec2 S;uniform vec4 L0,L1;uniform vec3 c0,c1,sky,bg;uniform float sh,night;
+ ${E({x0:e.x0,x1:e.x1,yf:e.yf,yc:e.yc,D:e.D,V:e.V,e:e.e,W0:e.z0,W1:e.z1,Y0:e.y0,Y1:e.y1})}
+ float edge_=99.;void near(float d){edge_=min(edge_,abs(d));}
+ // distance to the letters (room units, negative inside)
+ float let_(vec2 p){p=(p-vec2(0.,.2))*D/(D-e)+vec2(0.,.2);return texture(E,vec2(p.x/V+.5,.5-p.y/V*S.x/S.y)).r*V/S.x;}
+ vec2 way(vec2 p){vec2 h=vec2(.012,0.);return vec2(let_(p+h.xy)-let_(p-h.xy),let_(p+h.yx)-let_(p-h.yx));}
+ float bar(float x,float a,float b,float w){return smoothstep(a-w,a+w,x)*smoothstep(b+w,b-w,x);}
+ // how much of a light with slopes l=(into the room, up) comes through the window to p
+ float open_(vec3 p,vec2 l,float soft){float s=p.x-x0;if(s<0.)return 0.;vec2 q=p.zy+l*s,r=q+l*.3;float w=.006+soft*s,m=(Y0+Y1)*.5,z=(W0+W1)*.5;
+  float a=bar(q.x,W0,W1,w)*bar(q.y,Y0,mix(Y1,Y0+.35,sh),w)*bar(r.x,W0,W1,w)*bar(r.y,Y0,Y1,w);return a*(1.-bar(q.y,m-.055,m+.055,w)*min(1.,.055/w))*(1.-bar(q.x,z-.045,z+.045,w)*min(1.,.045/w));}
+ // the shadow of the letters
+ float shade(vec3 p,vec2 l,float j){float d=let_(p.xy);if(d>(e-p.z)/max(l.x,.05)+.04)return 1.;float s=.002+.004*j,r=1.,m=length(vec2(1.,l.y));for(int i=0;i<56;i++){float z=p.z+l.x*s;if(z>e)break;d=let_(p.xy+vec2(-1.,l.y)*s);r=min(r,.5+.5*d/(.002+s*.012)+smoothstep(e*.9,e,z));if(r<.01)return 0.;s+=clamp(d/m*.95,.0045,.06);}return r*r*(3.-2.*r);}
+ // bounced light, from the pictures
+ vec3 cell(vec2 u,float i,float j){u=clamp(u,.003,.997);vec3 c=textureLod(A,vec2((i+u.x)/5.,1.-(j+1.-u.y)/7.),0.).rgb;return c*c*.9;}
+ vec3 heaven(vec2 u){u=clamp(u,.002,.998);vec3 c=textureLod(A,vec2(u.x*.4,1.-(7.-u.y*2.)/7.),0.).rgb;return c*c*.9;}
+ vec3 bounce(vec2 u,vec2 l){float a=clamp(log(l.x/.14)/log(1.05/.14)*4.,0.,3.999),b=l.y<-.05?(l.y+.45)/.4:l.y<.25?1.+(l.y+.05)/.3:l.y<.6?2.+(l.y-.25)/.35:3.+(l.y-.6)/.5;b=clamp(b,0.,3.999);float i=floor(a),j=floor(b);a-=i;b-=j;return mix(mix(cell(u,i,j),cell(u,i+1.,j),a),mix(cell(u,i,j+1.),cell(u,i+1.,j+1.),a),b);}
+ vec3 see(vec2 f){vec2 v=f/R,p=(v-.5)*vec2(V,V*S.y/S.x),u=vec2(v.x,.5+(v.y-.5)*S.y/S.x/${e.ih.toFixed(3)});vec3 C=vec3(0.,.2,D),r=vec3(p,0.)-C;float px=V/R.x;
+  float t=1.;int k=0;float q=(yf-.2)/r.y;if(r.y<0.&&q<t){t=q;k=1;}q=(yc-.2)/r.y;if(r.y>0.&&q<t){t=q;k=2;}q=x0/r.x;if(r.x<0.&&q<t){t=q;k=3;}q=x1/r.x;if(r.x>0.&&q<t){t=q;k=4;}
+  vec3 x=C+r*t,N=k==1?vec3(0,1,0):k==2?vec3(0,-1,0):k==3?vec3(1,0,0):k==4?vec3(-1,0,0):vec3(0,0,1),alb=vec3(.56,.60,.47);float ao=1.,glass=0.,jit=h1(f);vec3 out_=vec3(0.);
+  if(k==0){near((x.x-x0)/px);near((x.x-x1)/px);near((x.y-yf)/px);near((x.y-yf-.268)/px);
+   // the letters stand a little off the wall: face, then sides, then the wall behind
+   vec3 g=C+r*(D-e)/D;float d=let_(g.xy),dw=let_(x.xy);if(d<.05+3.*px)near(max(0.,max(-d/px,(d-e*length(x.xy)/D)/px)));bool face=d<0.,side=false;vec3 y=g;if(!face)for(int i=1;i<13;i++){vec3 z=C+r*(D-e*(1.-float(i)/12.))/D;if(let_(z.xy)<0.){side=true;y=z;break;}}
+   if(face){x=g;alb=vec3(.87,.84,.75);N=normalize(vec3(way(g.xy)/.024*smoothstep(-.020,0.,d)*1.05,1.));}
+   else if(side){x=y;alb=vec3(.87,.84,.75);N=normalize(vec3(way(y.xy),1e-4));ao=.62+.3*y.z/e;}
+   else{ao=1.-.42*exp(-max(dw,0.)*${(.62/e.e).toFixed(2)});float base=step(x.y,yf+.268);alb=mix(alb,vec3(.80,.78,.68),base);float up=x.y-yf;ao*=1.-.34*exp(-(up-.268)*46.)*step(.268,up);ao*=mix(1.,.72,smoothstep(.10,0.,up));N.y+=.55*bar(up,.252,.268,.004);}
+   // plaster: seen best when the light skims it
+   vec2 z=x.xy;float a=fbm(z*2.3+3.),b=ns(z*37.)*.6+ns(z*81.)*.4;N=normalize(N+vec3(ns(z*21.+.5)-ns(z*21.+vec2(.9,.5)),ns(z*21.+.5)-ns(z*21.+vec2(.5,.9)),0.)*.035+vec3(ns(z*5.)-ns(z*5.+.4),0.,0.)*.022);alb*=.93+.12*a+.035*b;}
+  else if(k==1){near(x.z/px);near((x.x-x0)/px);near((x.x-x1)/px); // floorboards
+   float b=x.x*2.6,i=floor(b),g=h1(vec2(i,3.)),w=px/t*2.6;b-=i;alb=vec3(.40,.235,.125)*(.70+.5*g);float gr=ns(vec2(x.x*46.,x.z*1.7+g*30.))*.6+ns(vec2(x.x*120.,x.z*3.+g*9.))*.4;alb*=.80+.36*mix(gr,.5,clamp(w*6.,0.,1.));float gap=smoothstep(.0,.03+w,b)*smoothstep(1.,.97-w,b);alb*=mix(1.,gap,.75*clamp(1.6-w*8.,0.,1.));float en=abs(fract(x.z*.19+g*7.)-.5);alb*=1.-.4*smoothstep(.004+w*.03,0.,en);ao=1.-.5*exp(-x.z*5.)-.25*exp(-(x.x-x0)*4.);}
+  else if(k==2)alb=vec3(.80,.79,.74);
+  else{near(x.z/px*.4);near((x.y-yf)/px);ao=1.-.25*exp(-x.z*3.);float up=x.y-yf;if(up<.268){alb=vec3(.80,.78,.68);ao*=mix(1.,.72,smoothstep(.10,0.,up));}near((up-.268)/px);
+   if(k==3){ // the window: a painted frame, and what is outside
+    float z=x.z,y=x.y,c=max(max(W0-z,z-W1),max(Y0-y,y-Y1)),m=abs(y-(Y0+Y1)*.5)-.05;near(c/px*.5);near((c-.15)/px*.5);near((c+.06)/px*.5);near(m/px);if(c<.15){alb=vec3(.84,.82,.73);ao*=1.-.35*smoothstep(.02,0.,abs(c-.004));N.z+=.5*(1.-smoothstep(.0,.02,abs(c-.13)));}
+    if(c<-.06&&m>0.){glass=1.;float s=y+.25*(z-1.),lf=fbm(vec2(z*2.1+y*.6,y*2.6)+4.),tr=smoothstep(.03,-.05,s-.55-lf*.7);out_=mix(mix(vec3(.80,.90,.93),vec3(.42,.66,.86),smoothstep(.4,3.2,y)),vec3(.075,.125,.06)*(.45+2.*lf*lf)+vec3(.10,.10,.03)*smoothstep(.45,.85,ns(vec2(z*5.,y*6.))*.4+lf*.6),tr);
+     out_=mix(out_*(sky*1.9+c0*.06),mix(vec3(.010,.018,.045),vec3(.004,.006,.010),tr)+vec3(.30,.34,.14)*c1.g*.12*exp(-pow((y+.55)*2.2,2.)),night);}
+    float b=mix(Y1,Y0+.35,sh);if(c<-.04&&y>b){glass=0.;alb=vec3(.62,.56,.40);col_(alb);near((y-b)/px);}else if(c<-.04)near((y-b)/px);}}
+  vec3 col=vec3(0.);
+  for(int i=0;i<2;i++){vec4 l=i==0?L0:L1;vec3 lc=i==0?c0:c1;if(max(lc.r,lc.g)<.002)continue;vec3 d=normalize(vec3(-1.,l.y,l.x));float n=max(dot(N,d),0.),o=n>0.?open_(x,l.xy,l.z):0.;if(o>.001&&k==0&&x.z<e*.98)o*=shade(x+vec3(N.xy*.004,0.),l.xy,jit);col+=alb*lc*(n*o+bounce(u,l.xy)*ao*l.w*(1.-.55*sh));}
+  col+=alb*sky*heaven(u)*ao*(1.-.4*sh);
+  if(k==1){vec3 y=reflect(normalize(r),vec3(0,1,0)),z=x+y*(-x.z/y.z);float fr=.05+.30*pow(1.-max(-normalize(r).y,0.),5.),o=open_(vec3(z.xy,0.),L0.xy,.05)*L0.x/length(vec3(1.,L0.xy));col+=vec3(.6,.62,.5)*(c0*o+sky*.35)*fr*step(z.y,yc);}
+  if(glass>0.)col=out_;
+  col=1.-exp(-col*1.25);col=mix(col,col*col*(3.-2.*col),.35);vec2 z=v-.5;col*=1.-.42*dot(z,z);col=pow(col,vec3(1./2.2));return mix(bg,col,smoothstep(0.,.10,v.y));}
+ void main(){vec2 f=gl_FragCoord.xy;vec3 c=see(f);if(edge_<1.6)c=(see(f+vec2(.125,.375))+see(f+vec2(-.375,.125))+see(f+vec2(.375,-.125))+see(f+vec2(-.125,-.375)))*.25;o=vec4(c+(h1(f)-.5)*.02,1.);}`.replace("col_(alb);","alb*=.94+.06*sin(y*70.);")),G=(e.z0+e.z1)/2,L=(e.y0+e.y1)/2,g=p?[.35,.35]:[.9,.15];let i=e.x0+1.3,f=g[1]+1.6,k=0,_=0,V=0,C=9,b=0,u=0,q=0,o=0,l=-1,r=0;const W=(t,a,n)=>t.map((z,D)=>z+(a[D]-z)*n);return{grab:(t,a)=>a>v*.16&&a<v*.84&&t>s*.04&&t<s*.96,down(){V=1},up(){V=0,C=0},move(t){t.down&&(i+=t.dx/x,f-=t.dy/x,k=t.vx/x,_=-t.vy/x)},tap(){o>.5?l=0:u=u>.6?0:u+.36},step(t){if(C+=t,!V&&(i+=k*t,f+=_*t,k*=1-t*3,_*=1-t*3,o<.5)){const n=Math.min(1,t*(c.t<3?1.5:C>5?.12:0));i+=(g[0]+Math.sin(c.t*.07)*.5-i)*n,f+=(g[1]+Math.sin(c.t*.05)*.25-f)*n}i=CV.clamp(i,e.x0+(p?1.5:2.2),e.x0+16),f=CV.clamp(f,e.yf-3,e.yc+5),q+=((u-b)*60-q*9)*t,b=CV.clamp(b+q*t,0,1);const a=(L-f)/(i-e.x0)<-.12;o+=((a?1:0)-o)*Math.min(1,t*(a?.9:1.6)),o>.75&&a?(r+=t,r>.7&&c.egg()):r=0,l>=0&&(l+=t*.42,l>1&&(l=-1)),r>9&&l<0&&Math.sin(c.t*.37)>.995&&(l=0)},draw(){const t=G/(i-e.x0),a=(L-f)/(i-e.x0),n=CV.clamp((a+.1)/.42),z=W([1,.3,.08],[1,.8,.5],CV.ease(n)).map(y=>y*5.6*CV.clamp((a+.14)/.16)*(1-o)),D=r>.7?r<1.5?Math.sin(r*47)*Math.sin(r*31)>.1?1:.12:1:0,I=W([.42,.62,.7],[.05,.085,.17],o);let M=[.5,-.085,.03,1],S=[.95,1.05,.52].map(y=>y*1.55*D*o);if(l>=0){const y=l*l*(3-2*l);M=[CV.mix(.16,1.3,y),-.02,.05,.6],S=[1,.93,.8].map(P=>P*2.6*Math.sin(l*Math.PI)*o)}h.pass(R,{E:$,A,S:[s,v],L0:[t,a,.0125,1],L1:M,c0:z,c1:S,sky:I.map(y=>y*1.25),bg:[43/255,31/255,23/255],sh:b,night:o,t:c.t})},get I(){return{X:i,Y:f,night:o,W:x,cx:s/2,cy:v/2}}}}});

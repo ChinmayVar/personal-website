@@ -1,551 +1,568 @@
 // built by tools/pack.mjs. Sources are listed in README.md
 self.SITE = {
-schools: [["#d98a74","Saban",3,434,377,163,-41],
-["#89c7ef","Parcells",1,447,-536,500,-1086],
-["#f1cd64","West Coast",27,-638,-363,-700,-890],
-["#69f4d3","Shanahan",31,-1165,28,-641,-268],
-["#b9aaff","Air Raid",50,-295,578,-522,851],
-["#5dd6a6","Tampa 2",45,-474,-676,-429,-1214],
-["#62afc0","Split safety",132,-652,426,-608,1427],
-["#fbaf8a","Spread option",197,901,-876,548,-1738],
-["#899af2","Belichick",2,1076,-268,267,-375],
-["#b9f387","McVay",33,-1025,432,-739,233],
-["#9de8fe","Carroll",48,-33,28,179,312],
-["#e58fea","Payton",20,7,-853,45,-1752],
-["#e9b1d7","Ravens",39,-1388,44,-912,-326],
-["#e683a6","Stoops",52,926,442,157,652],
-["#a3c260","McCarthy",72,-996,-579,-757,-1172],
-["#fd645f","Schottenheimer",201,-559,-1042,-481,-1594],
-["#fe7a0f","46",219,-323,36,198,-671],
-["#29ba9d","Miami\u2013Dallas",210,135,-288,536,-694],
-["#379bf5","Air Coryell",42,-249,-255,-302,118],
-["#86a83f","John Fox",233,-216,-949,-205,-146],
-["#f9ab1d","Iowa",262,499,729,-67,775],
-["#b58bc9","Bowden",266,123,789,240,1339],
-["#c9bd8f","Bobby Ross",213,1032,114,990,414],
-["#49d158","Hurry-up",203,62,450,172,1013],
-["#c874ec","Utah",158,760,-532,852,-533],
-["#c09d36","Bison",288,176,-1041,119,-990],
-["#fed8c4","Stanford",75,-1403,-302,-1108,239],
-["#3cb9ff","Paul Brown",0,-711,-729,-294,-874],
-["#1ee6fa","Gillman",347,-43,-513,-238,-472],
-["#a0a8d1","Landry",208,-762,57,-1032,-90],
-["#ed62c1","Bryant",360,1569,-73,1239,-156],
-["#82a281","Woody Hayes",364,616,-811,1040,-1020],
-["#a4da23","Arkansas",367,549,148,800,-238],
-["#ff5991","Nebraska",396,627,-1008,711,-1336],
-["#e8d4fe","Don James",256,489,-194,652,-7],
-["#24af32","One-back",314,-86,390,-224,520],
-["#ebffc3","USC",395,-335,280,-524,-459],
-["#c0e2bf","Clawson",277,-326,846,-500,1177],
-["#0acdd7","Jackrabbits",386,304,-831,160,-1412],
-["#4bf09b","Oregon",408,791,-171,554,397],
-["#e1e119","TCU",385,-211,640,-174,1173]],
-coaches: `Paul Brown|27||-711|-601|-294|-746|
-Bill Parcells|1|d|435|-408|488|-958|
-Bill Belichick|8|d|1076|-132|267|-240|
-Nick Saban|0|d|434|517|163|87|
-Lane Kiffin|10|o|-32|232|180|516|48
-Kirby Smart|0|d|554|590|279|162|3
-Steve Sarkisian|10|o|-123|166|89|449|48
-Dan Lanning|0|d|642|576|367|176|5
-Mario Cristobal|0|o|440|441|199|11|3
-Jimbo Fisher|21|o|9|777|125|1327|413
-Mark Dantonio|0|d|540|526|257|98|3
-Mel Tucker|0|d|346|557|15|168|3
-Will Muschamp|0|d|258|530|23|40|3
-Jeremy Pruitt|0|d|528|461|287|34|3
-Brian Daboll|8|o|1077|-56|268|-164|2
-Bill O\u2019Brien|8|o|1165|-86|356|-193|2
-Josh McDaniels|8|o|1036|-216|228|-323|2
-Mike Vrabel|8|d|1165|-22|356|-129|15
-Romeo Crennel|1|d|332|-333|399|-882|1
-Charlie Weis|1|o|420|-332|489|-882|1
-Sean Payton|11|o|7|-725|45|-1624|
-Todd Bowles|1|d|347|-397|400|-946|1
-Al Groh|1|d|508|-332|577|-893|1
-Eric Mangini|8|d|989|-24|180|-131|2
-Joe Judge|8||988|-88|179|-195|2
-Matt Patricia|8|d|988|-152|179|-259|2
-Brian Flores|8|d|1212|-214|404|-321|2
-Bill Walsh|2|o|-758|-235|-820|-762|
-Mike Holmgren|2|o|-846|-249|-908|-776|27
-Andy Reid|2|o|-939|-122|-1001|-649|28
-George Seifert|2|d|-794|-313|-856|-840|27
-Mike Shanahan|3|o|-1165|220|-641|-76|
-Kyle Shanahan|3|o|-1133|296|-610|0|31
-Sean McVay|9|o|-1025|565|-739|366|
-Matt LaFleur|3|o|-1077|157|-553|-139|31
-Mike McDaniel|3|o|-1165|144|-641|-152|31
-Kevin O\u2019Connell|9|o|-1044|641|-759|442|33
-Zac Taylor|9|o|-937|612|-651|413|33
-Doug Pederson|2|o|-761|-159|-824|-686|29
-John Harbaugh|12||-1508|68|-1032|-302|
-Jon Gruden|2|o|-882|-314|-944|-841|28
-Sean McDermott|2|d|-1025|-186|-1088|-713|29
-Don Coryell|18|o|-249|-123|-302|251|
-Joe Gibbs|18|o|-337|-121|-390|253|42
-Chuck Noll|28|d|-131|-430|-326|-389|347
-Tony Dungy|5|d|-366|-548|-321|-1086|
-Lovie Smith|5|d|-454|-516|-409|-1054|45
-Mike Tomlin|5|d|-366|-472|-321|-1010|45
-Pete Carroll|10|d|-33|156|179|440|
-Dan Quinn|10|d|56|218|268|501|48
-Hal Mumme|4|o|-355|630|-582|903|
-Mike Leach|4|o|-443|645|-670|918|50
-Bob Stoops|13|d|926|606|157|815|
-Lincoln Riley|4|o|-531|582|-758|855|51
-Sonny Dykes|4|o|-531|646|-758|919|51
-Kliff Kingsbury|4|o|-470|517|-697|790|206
-Josh Heupel|13|o|926|530|157|739|52
-Dennis Green|2|o|-673|-159|-736|-686|27
-Brian Billick|2|o|-582|-220|-644|-747|57
-Gary Kubiak|3|o|-1253|272|-729|-24|31
-Robert Saleh|3|d|-1341|268|-818|-28|59
-DeMeco Ryans|3|d|-1256|336|-733|40|32
-Bobby Slowik|3|o|-1253|208|-729|-88|31
-Klint Kubiak|3|o|-1341|204|-817|-92|59
-Klay Kubiak|3|o|-992|349|-469|53|32
-Mike LaFleur|3|o|-1080|360|-557|64|32
-Raheem Morris|10|d|144|249|357|532|49
-Joe Brady|2|o|-1207|-167|-1269|-694|41
-Jeff Hafley|3|d|-1045|285|-522|-11|32
-Aaron Glenn|11|d|95|-737|133|-1636|20
-Jesse Minter|12|d|-1508|144|-1032|-226|39
-Todd Monken|12|o|-1509|-8|-1033|-378|39
-Mike McCarthy|14|o|-996|-494|-757|-1088|
-Shane Steichen|2|o|-679|-31|-741|-558|129
-Liam Coen|9|o|-1113|577|-827|378|33
-Jim Harbaugh|26|o|-1403|-174|-1108|367|
-Brian Schottenheimer|15|o|-471|-906|-393|-1414|201
-Nick Sirianni|2|o|-591|-28|-653|-555|129
-Ben Johnson|11|o|183|-682|221|-1581|79
-Dan Campbell|11|o|95|-673|133|-1572|20
-Kevin Stefanski|2|o|-1113|-242|-1176|-769|240
-Dave Canales|10|o|17|80|230|364|48
-Kellen Moore|14|o|-1084|-527|-845|-1120|72
-Mike Macdonald|12|d|-1596|113|-1120|-257|39
-Mike Locksley|0|o|352|429|111|11|3
-Nathaniel Hackett|3|o|-989|216|-465|-80|34
-Nick Rallis|2|d|-497|-147|-560|-673|108
-Tommy Rees|2|o|-1201|-295|-1264|-822|80
-Jeff Ulbrich|10|d|-71|80|142|364|48
-Declan Doyle|11|o|-81|-655|-44|-1554|20
-Anthony Weaver|12|d|-1420|96|-944|-274|39
-Pete Carmichael|11|o|-81|-719|-43|-1618|20
-Jim Leonhard|20|d|675|883|-87|978|265
-Brad Idzik|10|o|-120|294|92|577|48
-Ejiro Evero|6|d|-740|557|-696|1558|132
-Press Taylor|2|o|-763|-95|-825|-622|38
-Dennis Allen|11|d|6|-801|43|-1700|20
-Dan Pitcher|9|o|-956|676|-671|477|37
-Al Golden|1|d|596|-330|665|-894|22
-Travis Switzer|12|o|-1597|49|-1121|-321|39
-Mike Rutenberg|10|d|193|121|406|404|138
-Klayton Adams|2|o|-767|-31|-829|-558|129
-Christian Parker|6|d|-667|478|-622|1479|132
-Davis Webb|11|o|94|-801|131|-1700|20
-Vance Joseph|11|d|-82|-783|-45|-1682|20
-Drew Petzing|2|o|-1203|-231|-1265|-758|80
-Kelvin Sheppard|11|d|95|-609|132|-1508|79
-Adam Stenavich|3|o|-1156|80|-633|-216|34
-Jonathan Gannon|2|d|-587|-92|-649|-619|129
-Nick Caley|8|o|948|-216|140|-323|2
-Matt Burke|16|d|-353|152|190|-555|222
-Jim Bob Cooter|5|o|-190|-580|-145|-1118|246
-Lou Anarumo|9|d|-868|676|-583|477|37
-Grant Udinski|9|o|-848|548|-563|349|123
-Anthony Campanile|3|d|-1244|80|-721|-216|35
-Eric Bieniemy|2|o|-1115|-177|-1177|-703|29
-Steve Spagnuolo|2|d|-1119|-49|-1181|-575|29
-Andrew Janocko|3|o|-1344|334|-821|38|59
-Rob Leonard|8|d|1253|-140|444|-247|134
-Chris O\u2019Leary|12|d|-1503|208|-1027|-162|70
-Nate Scheelhaase|9|o|-1036|489|-750|290|33
-Chris Shula|9|d|-948|484|-662|285|33
-Sean Duggan|3|d|-1068|93|-545|-203|34
-Wes Phillips|9|o|-937|548|-651|349|33
-Zak Kuhr|8|d|1116|42|307|-65|17
-Doug Nussmeier|14|o|-908|-526|-668|-1120|72
-Brandon Staley|6|d|-666|630|-621|1631|132
-Matt Nagy|2|o|-1027|-122|-1089|-649|29
-Dennard Wilson|16|d|-529|184|12|-514|220
-Frank Reich|2|o|-675|-95|-737|-622|38
-Brian Duker|11|d|183|-746|221|-1645|69
-Sean Mannion|3|o|-980|152|-457|-144|34
-Vic Fangio|6|d|-652|554|-608|1555|
-Brian Angelichio|9|o|-860|484|-574|285|123
-Patrick Graham|8|d|1164|-150|355|-257|2
-Brian Fleury|3|o|-1077|221|-553|-75|32
-Aden Durde|10|d|144|185|356|468|49
-Zac Robinson|9|o|-1124|513|-838|314|33
-Gus Bradley|10|d|55|154|267|437|48
-David Blough|10|o|56|282|269|565|49
-Daronte Jones|9|d|-1132|641|-847|442|36
-Mike Norvell|23|o|62|654|172|1217|203
-Dave Doeren|20|d|675|819|-59|850|155
-Tavita Pritchard|26|o|-1491|-92|-1195|450|287
-Tony Elliott|21|o|158|1033|275|1584|145
-Dabo Swinney|21|o|127|969|244|1520|267
-Brent Key|22|o|856|253|814|553|285
-Jeff Brohm|35|o|-286|464|-424|595|278
-Fran Brown|1|d|772|-371|753|-890|161
-James Franklin|22|o|1056|306|1015|606|284
-Tosh Lupoi|0|d|264|429|23|-24|3
-Manny Diaz|21|d|215|884|332|1435|268
-Pat Narduzzi|0|d|704|512|367|112|10
-Rhett Lashlee|23|o|61|502|171|1065|203
-Jake Dickert|25|d|264|-975|207|-924|288
-Bret Bielema|20|d|587|845|-147|827|262
-Curt Cignetti|0|o|616|462|375|48|3
-Kirk Ferentz|20|o|477|781|-235|827|262
-Kyle Whittingham|24|d|880|-512|972|-512|
-Pat Fitzgerald||d|-479|-47|-530|-322|
-P.J. Fleck|17|o|204|-18|608|-422|166
-Matt Rhule|1||684|-330|665|-830|98
-David Braun|25|d|0|-958|-57|-908|342
-Ryan Day|7|o|902|-824|549|-1686|197
-Matt Campbell||o|61|387|-248|466|
-Barry Odom|34|d|577|-78|740|109|257
-Greg Schiano|17|d|205|-82|608|-486|212
-Bob Chesney||d|-44|-240|-56|-213|
-Jedd Fisch||o|-341|-190|-309|-205|
-Luke Fickell|7|d|990|-779|637|-1642|197
-Brent Brennan|36|o|-547|354|-736|-385|302
-Kenny Dillingham|23|o|150|616|260|1180|141
-Dave Aranda|24|d|900|-372|991|-372|290
-Kalani Sitake|24|d|792|-480|884|-481|158
-Scott Frost|39|o|820|-119|583|449|205
-Scott Satterfield|33|o|458|-856|542|-1184|398
-Deion Sanders|||-611|-440|-845|-984|
-Willie Fritz|||-241|179|-40|-142|
-Jimmy Rogers|38|d|306|-779|161|-1360|386
-Lance Leipold|20|o|410|909|-264|955|264
-Collin Klein|20|o|323|844|-351|869|263
-Eric Morris|4|o|-495|710|-722|983|51
-Joey McGuire|1||586|-266|613|-766|161
-Morgan Scalley|24|d|880|-588|971|-588|158
-Rich Rodriguez|21|o|-49|944|68|1495|267
-Kalen DeBoer||o|719|201|362|600|
-Ryan Silverfield|23|o|-26|608|84|1171|141
-Alex Golesh|13|o|838|495|69|704|56
-Jon Sumrall|13|d|1102|538|333|747|207
-Will Stein|0|o|730|576|455|147|7
-Pete Golding|0|d|346|493|75|104|3
-Jeff Lebby|13|o|897|687|128|896|193
-Eliah Drinkwitz|23|o|150|552|260|1116|203
-Brent Venables|13|d|838|623|69|832|52
-Shane Beamer|22||1120|170|1078|470|286
-Mike Elko|37|d|-414|915|-588|1247|277
-Clark Lea|37|d|-502|895|-676|1227|195
-Urban Meyer|7|o|901|-748|548|-1610|
-Monte Kiffin|5|d|-454|-580|-409|-1118|45
-Jim Johnson|2|d|-897|7|-959|-520|29
-Tom Coughlin|1|o|528|-396|582|-958|1
-Marty Schottenheimer|15|d|-559|-914|-481|-1434|
-Bruce Arians|15|o|-620|-990|-507|-1510|201
-Gus Malzahn|23|o|62|578|172|1141|
-Art Briles|4|o|-407|709|-634|982|51
-Chip Kelly|39|o|792|-55|555|513|408
-Dana Holgorsen|4|o|-443|581|-670|854|51
-Mark Stoops|13|d|1014|494|245|704|377
-Tom Landry|29|d|-762|187|-1032|40|
-Dan Reeves|29|o|-793|263|-1064|116|208
-Jimmy Johnson|17|d|135|-159|536|-566|
-Dave Wannstedt|17|d|48|-236|448|-621|210
-Butch Davis|17|d|117|-83|520|-490|210
-Bobby Ross|22|o|1032|166|990|466|
-Ernie Zampese|18|o|-223|-46|-276|328|42
-Norv Turner|18|o|-311|-47|-364|327|214
-Mike Martz|18|o|-135|-75|-188|298|214
-Dick Vermeil|28|o|48|-360|-147|-319|348
-Jim Fassel||o|-96|-569|-102|-705|
-Buddy Ryan|16|d|-443|100|102|-583|
-Jeff Fisher|16|d|-531|120|14|-578|219
-Gregg Williams|16|d|-619|84|-74|-616|220
-Jim Schwartz|16|d|-441|176|100|-507|220
-Rex Ryan|16|d|-355|88|102|-659|219
-Mike Pettine|16|d|-267|88|190|-619|223
-Anthony Lynn|16|o|-419|24|67|-723|223
-Wade Phillips|28|d|133|-424|-62|-383|351
-Bill Cowher|15|d|-647|-896|-569|-1412|201
-Dick LeBeau|15|d|-735|-929|-657|-1458|227
-Dom Capers|15|d|-676|-830|-610|-1330|227
-Marvin Lewis|15|d|-500|-838|-434|-1350|227
-Ken Whisenhunt|15|o|-708|-993|-595|-1522|227
-Mike Zimmer|15|d|-500|-774|-434|-1286|230
-John Fox|19|d|-216|-897|-205|-94|
-Jack Del Rio|19|d|-216|-821|-205|-18|233
-Mike Smith|19|d|-240|-757|-229|46|234
-Mike McCoy|19|o|-304|-855|-293|-51|233
-Adam Gase|19|o|-128|-878|-117|-74|233
-Steve Mariucci|2|o|-937|-186|-1000|-713|28
-Ray Rhodes|2|d|-618|-287|-680|-814|27
-Brad Childress|2|o|-1022|-250|-1084|-777|29
-Pat Shurmur|2|o|-1031|-58|-1093|-585|29
-Jay Gruden|2|o|-870|-378|-932|-905|40
-Bill Callahan|2|o|-965|-378|-1028|-905|40
-Jim L. Mora|2|d|-1058|-314|-1120|-841|238
-Leslie Frazier|2|d|-1119|-113|-1181|-639|29
-Jim Caldwell|5|o|-278|-580|-233|-1118|45
-Todd Haley|1|o|314|-525|366|-1074|1
-Tony Sparano|1|o|314|-461|366|-1010|1
-Jason Garrett||o|-257|-310|-297|-527|
-Ben McAdoo|14|o|-908|-462|-669|-1056|72
-Joe Philbin|14|o|-1084|-463|-845|-1056|72
-Doug Marrone|11|o|7|-649|44|-1548|20
-Chuck Pagano|17|d|29|-108|432|-493|212
-Arthur Smith|8|o|1253|-76|444|-183|17
-Earle Bruce|31|o|704|-691|1128|-900|364
-Don James|34|d|489|-47|652|140|
-Gary Pinkel|34|o|488|-123|652|64|256
-George Perles|28|d|-219|-400|-414|-359|44
-Lou Holtz||o|299|14|223|-431|
-LaVell Edwards||o|-408|-275|-477|-607|
-Jim Tressel|31|o|617|-759|1041|-968|255
-Hayden Fry|20|o|499|857|-175|903|
-Bill Snyder|20||411|845|-263|891|262
-Barry Alvarez|20|d|499|933|-176|979|262
-Paul Chryst|20|o|587|909|-87|914|264
-Bobby Bowden|21|o|39|917|156|1467|
-Tommy Bowden|21|o|39|993|156|1543|266
-Mark Richt|21|o|127|905|244|1456|266
-Steve Spurrier||o|691|-242|327|-440|
-Mack Brown||o|295|99|112|-391|
-Gene Chizik|17|d|-41|-172|360|-557|378
-Les Miles|31|o|613|-607|1037|-816|365
-Mike Gundy|31|o|704|-627|1128|-836|272
-Gary Patterson|40|d|-211|773|-174|1305|385
-Chris Petersen|39|o|791|97|554|665|408
-Brian Kelly||o|-921|73|-826|111|
-Dave Clawson|37|o|-326|898|-500|1229|
-Bobby Petrino|35|o|-198|506|-336|636|374
-Todd Graham||d|171|687|33|1021|
-Dan Mullen|7|o|989|-715|636|-1578|197
-Charlie Strong|7|d|901|-672|548|-1534|197
-Kevin Sumlin|13|o|1014|622|245|832|52
-Ed Orgeron|10|d|-121|230|91|513|48
-Ralph Friedgen|22|o|1032|242|990|542|213
-George O\u2019Leary|22|d|944|218|902|518|213
-Frank Beamer|22||1120|234|1078|534|213
-David Shaw|26|o|-1403|-98|-1107|443|75
-Craig Bohl|25|d|176|-959|119|-909|
-Chris Klieman|25|d|88|-989|31|-938|288
-Gary Andersen|24|d|880|-436|972|-436|158
-Dick Jauron|1|d|666|-458|718|-1022|200
-Herm Edwards|5|d|-278|-516|-233|-1054|45
-Jim Haslett|15|d|-764|-865|-657|-1394|227
-Mike Sherman|2|o|-934|-250|-996|-777|28
-Mike Mularkey|15|o|-764|-801|-698|-1330|227
-Mike Tice|2|o|-585|-156|-648|-683|57
-Chan Gailey|15|o|-588|-832|-522|-1348|227
-Dave McGinnis|16|d|-531|56|14|-642|220
-Mike Nolan|29|d|-850|184|-1120|37|209
-Hue Jackson|15|o|-412|-842|-346|-1350|230
-Jim E. Mora|34|d|401|-47|564|141|256
-Mike Riley|36|o|-459|396|-648|-343|375
-Dave Campo|17|d|224|-210|625|-614|210
-Rod Marinelli|5|d|-366|-624|-321|-1162|45
-Mike Munchak|16|o|-619|148|-76|-552|220
-Dirk Koetter|34|o|577|-14|740|173|373
-Matt Eberflus|5|d|-348|-688|-303|-1226|304
-Tom Cable|10|o|-159|102|54|385|48
-Mike Singletary|29|d|-881|248|-1152|101|299
-Scott Linehan|35|o|-215|378|-354|508|374
-Chris Palmer|1|o|578|-460|630|-1022|1
-Gunther Cunningham|15|d|-532|-990|-419|-1542|201
-Marty Mornhinweg|2|o|-943|-58|-1005|-585|29
-Dennis Erickson|35|o|-110|447|-248|577|
-Jim Zorn|2|o|-970|-314|-1032|-841|28
-Marc Trestman|2|o|-775|-377|-837|-904|30
-Steve Wilks|2|d|-855|-57|-917|-584|337
-Antonio Pierce|5|d|-190|-516|-145|-1054|292
-Vince Tobin|29|d|-727|109|-998|-38|325
-Brian Callahan|9|o|-849|612|-563|413|37
-Bruce Coslet|2|o|-530|-284|-592|-811|333
-Jim Tomsula|26|d|-1491|-156|-1196|386|75
-David Culley|2|o|-851|-121|-913|-648|29
-Jerod Mayo|8|d|1124|-214|316|-321|2
-Mike Ditka|29|o|-815|111|-1086|-36|208
-Art Shell|18|o|-161|-203|-213|170|357
-Cam Cameron|15|o|-444|-970|-393|-1478|201
-Rob Chudzinski|17|o|28|-44|432|-429|212
-Freddie Kitchens|15|o|-796|-993|-683|-1522|231
-Ray Perkins|1|o|490|-484|542|-1034|1
-Ron Erhardt|1|o|402|-484|454|-1034|1
-Paul Hackett|2|o|-706|-311|-768|-838|27
-Sam Wyche|2|o|-670|-223|-732|-750|27
-Marcus Freeman|7|d|1078|-778|725|-1641|169
-Jason Eck|38|o|305|-627|160|-1208|386
-Lance Taylor||o|-636|234|-430|-286|
-Ron Rivera|2|d|-849|-185|-912|-712|29
-Glenn Schumann|0|d|481|657|211|228|5
-Philip Rivers||o|176|-348|-40|-284|
-Jeff Traylor||o|565|383|447|254|
-Jay Hill|24|d|968|-481|1060|-482|158
-Matt Entz|25|d|88|-925|31|-874|289
-Todd Wash|10|d|-159|38|54|321|48
-Teryl Austin|5|d|-348|-408|-303|-946|47
-Shane Day||o|-486|-359|-655|137|
-Don Shula|27|d|-623|-622|-206|-766|392
-Sid Gillman|28|o|-43|-461|-238|-420|
-George Allen|28|d|-40|-385|-235|-344|347
-Marv Levy|28||-128|-366|-323|-325|348
-Ted Marchibroda|28|o|-40|-321|-235|-280|348
-Bum Phillips|28|d|45|-449|-150|-408|347
-Jack Pardee||d|-498|-443|174|-728|
-Bud Grant||d|-331|223|-98|-478|
-Jerry Burns||o|-643|319|-193|-537|
-Chuck Knox|27|o|-712|-461|-295|-606|391
-Forrest Gregg||o|-195|-667|-164|-1207|
-Tom Flores|18|o|-161|-139|-214|234|390
-Jerry Glanville||d|158|328|55|-183|
-Ray Handley|1|o|332|-269|401|-818|1
-Bear Bryant|30|o|1449|-48|1119|-132|
-Gene Stallings|30|d|1361|-4|1031|-87|360
-Howard Schnellenberger|30|o|1449|28|1119|-56|360
-Sylvester Croom|30|o|1361|-68|1031|-151|360
-Woody Hayes|31|o|616|-683|1040|-892|
-Bo Schembechler|31|o|527|-672|952|-881|364
-Bill McCartney|31|d|525|-608|949|-817|365
-Frank Broyles|32|o|477|200|728|-186|
-Barry Switzer|32|o|565|213|816|-174|367
-Johnny Majors|32|o|389|241|640|-146|367
-Jackie Sherrill|32|d|389|177|640|-210|369
-R.C. Slocum|32|d|415|113|666|-274|370
-Bob Davie|32|d|301|177|552|-209|370
-Bob Stull|34|o|488|29|652|216|256
-John L. Smith|35|d|-198|442|-336|572|314
-John Robinson|36|o|-459|332|-648|-407|395
-Bruce Snyder|36|o|-477|268|-665|-471|375
-Mike Stoops|13|d|1014|558|245|768|52
-Tommy Tuberville|17|d|47|-172|448|-557|210
-Larry Coker|17|o|116|-19|520|-426|212
-Joe Paterno|||143|-497|182|-806|
-Tom Osborne|33|o|491|-984|575|-1312|396
-Dick MacPherson||d|790|-279|726|-397|
-Paul Pasqualoni||d|613|-532|271|-739|
-Ron McBride||o|209|-577|634|-351|
-Dennis Franchione|40|o|-211|697|-174|1229|
-John Stiegelmeier|38|d|304|-703|160|-1284|
-George Halas||o|-352|-766|-204|-202|
-Vince Lombardi||o|-747|367|-403|-537|
-Jim Lee Howell|||-840|337|-815|-269|
-John Madden|18|d|-249|-199|-302|175|42
-Weeb Ewbank|27|o|-712|-525|-295|-670|0
-Blanton Collier|27||-711|-677|-295|-822|0
-Bill Arnsparger|27|d|-799|-632|-383|-776|392
-Red Blaik||o|-868|411|-496|-518|
-John McKay|36|o|-371|337|-560|-402|
-Bob Devaney|33|o|579|-956|663|-1284|
-Frank Solich|33|o|480|-1048|564|-1376|381
-Jerry Moore|33|o|482|-920|566|-1248|381
-John Ralston||o|224|-425|-104|-772|
-Bill Peterson||o|592|307|505|342|
-Chuck Fairbanks||d|894|-297|686|-698|
-Sam Rutigliano||o|-117|-1006|-98|-976|
-Kay Stephenson|27|o|-624|-519|-207|-663|355
-Gary Moeller|31||437|-631|861|-840|365
-Lloyd Carr|31|d|528|-736|952|-945|365
-Frank Maloney|31|o|439|-695|864|-904|365
-Phillip Fulmer|32|o|301|241|552|-145|369
-Mike Bellotti|39|o|791|21|554|589|
-Mike Price||o|306|-906|20|-803|
-Ted Tollner||o|-569|487|-357|-119|
-Mike Gottfried||o|-235|-1004|-89|-7|
-Pat Jones|17|d|223|-146|624|-550|210
-Terry Bowden|21|o|10|841|126|1391|266
-Chuck Amato|21|d|98|841|214|1391|266
-Ron Zook|||-377|475|57|-98|
-Steve Addazio|7|o|813|-716|460|-1578|197
-Karl Dorrell|3|o|-1253|144|-729|-152|31
-Rick Minter||d|204|54|-375|-455|
-Hank Stram||o|-13|-1054|-188|-976|
-Don McCafferty|27|o|-800|-568|-383|-712|391
-John Rauch||o|-1024|22|-785|-473|
-Red Miller||o|1003|-401|321|-637|
-Ray Malavasi|27|d|-800|-504|-383|-648|355
-Raymond Berry||o|-123|576|77|-251|
-Darrell Royal||o|-28|694|-87|74|
-Emory Bellard||o|289|691|517|-335|
-Ara Parseghian||o|707|-884|981|-741|
-Dan Devine|||-1211|-47|-982|-444|
-Vince Dooley|||686|288|-416|-213|
-Danny Ford|30||1537|-21|1207|-104|360
-Duffy Daugherty|||-337|-1026|-71|-841|
-Murray Warmath|||-643|698|-484|-748|
-Pat Dye|30|d|1450|-124|1120|-208|360
-Terry Donahue|||-353|-342|-835|-391|
-Hugh Freeze||o|251|765|21|246|
-Bryan Harsin|39|o|879|34|642|601|275
-Tom Herman|7|o|813|-780|460|-1642|197
-Sam Pittman|0|o|569|654|299|240|5
-Billy Napier|0|o|466|593|191|163|3
-Jim McElwain|0|o|290|621|103|168|3
-Butch Jones||o|688|390|398|-21|
-Houston Nutt|17|o|312|-148|712|-548|412
-Derek Dooley|0|o|378|621|112|232|3
-Matt Luke|32|o|502|277|752|-110|497
-Joe Moorhead||o|837|177|461|-93|
-Derek Mason|26|d|-1315|-134|-1019|408|287
-Kevin Wilson|13|o|838|559|69|768|52
-Tom Allen||d|379|768|-3|630|
-Randy Edsall|1|d|616|-394|670|-958|200
-DJ Durkin|26|d|-1315|-198|-1020|344|75
-Brady Hoke|31|d|440|-759|864|-968|405
-Sherrone Moore|26|o|-1403|-250|-1108|291|75
-Jonathan Smith|39|o|879|98|642|665|275
-Jerry Kill|40|d|-122|756|-85|1289|385
-Bo Pelini|10|d|105|90|318|373|48
-Mark Helfrich|39|o|880|-30|643|537|205
-Willie Taggart|26|o|-1491|-220|-1196|322|75
-Danny Hope|30|o|1455|92|1125|8|362
-Darrell Hazell|31|o|705|-755|1129|-964|261
-Ryan Walters|34|d|576|-142|740|45|165
-Kyle Flood|17|o|293|-81|696|-484|166
-Chris Ash|20|d|565|781|-178|763|155
-Rick Neuheisel||o|-768|682|-553|147|
-DeShaun Foster|39|o|704|-79|467|488|205
-Clay Helton|10|o|-32|296|181|580|4
-Chad Morris|21|o|215|948|332|1499|145
-Joker Phillips||o|791|326|-86|160|
-Zach Arnett||d|-321|788|-359|945|
-Robbie Caldwell|21|o|70|1057|187|1607|145
-Tim Beckman||d|983|51|500|30|
-Bill Cubit||o|798|398|386|-716|
-Bill Lynch||o|-590|764|-341|34|
-Tim Brewster||o|669|662|-82|232|
-Tracy Claeys|40|d|-123|692|-86|1225|454
-Scott Shafer|11|d|5|-585|42|-1484|252
-Dino Babers|4|o|-451|774|-678|1047|204
-Mike London|1|d|474|-268|525|-818|22
-Bronco Mendenhall||d|-898|-646|-408|176|
-Justin Fuente|40|o|-166|837|-128|1369|274
-Brent Pry|22|d|1026|370|984|670|149
-Jim Grobe||d|913|758|24|944|
-Dan Hawkins|34|o|576|50|740|237|306
-Jon Embree|3|o|-1168|360|-645|64|32
-Mike MacIntyre|32|d|326|305|576|-81|497
-Tony Levine|13||985|686|216|896|282
-Major Applewhite||o|891|322|276|-814|
-Paul Rhoads||d|1077|-323|775|-330|
-Turner Gill|33|o|403|-984|487|-1312|381
-David Beaty|13|o|1102|602|333|811|282
-Matt Wells||o|1094|-405|538|236|
-Bill Stewart|21|o|-137|921|-20|1471|184
-Neal Brown||o|658|728|410|338|
-Jimmy Lake|39|d|702|49|465|616|275
-Frank Spaziani||d|325|-1057|-5|-1347|
-Jeff Tedford|39|o|703|-15|466|552|408
-Justin Wilcox|39|d|703|113|466|680|275
-David Cutcliffe|32|o|414|305|664|-82|369
-Paul Johnson||o|976|-548|766|-820|
-Geoff Collins|7|d|1077|-714|724|-1577|280
-Randy Shannon|17|d|136|-235|537|-642|210
-Tom O\u2019Brien||o|706|-953|308|-908|
-Larry Fedora||o|1006|-641|719|-618|
-June Jones||o|310|915|-72|310|
-Troy Taylor||o|-862|-752|254|-1009|`,
+schools: [["#d98a74","Saban",3,452,410,185,-27],
+["#89c7ef","Parcells",1,524,-520,183,-1063],
+["#f1cd64","West Coast",27,-847,-385,-693,-792],
+["#69f4d3","Shanahan",31,-1211,136,-620,-109],
+["#b9aaff","Air Raid",50,-400,605,-682,789],
+["#5dd6a6","Tampa 2",45,-533,-701,-666,-1136],
+["#62afc0","Split safety",132,-757,491,-727,1365],
+["#fbaf8a","Spread option",197,899,-687,487,-1671],
+["#899af2","Belichick",2,1067,-75,289,-359],
+["#b9f387","McVay",33,-1129,540,-693,295],
+["#9de8fe","Carroll",48,-75,68,228,327],
+["#e58fea","Payton",20,28,-827,-16,-1690],
+["#e9b1d7","Ravens",39,-1486,-11,-1024,-294],
+["#e683a6","Stoops",52,498,762,85,677],
+["#a3c260","McCarthy",72,-1088,-564,-973,-1010],
+["#fd645f","Schottenheimer",201,-522,-1080,-562,-1527],
+["#fe7a0f","46",219,-369,99,346,-615],
+["#29ba9d","Miami\u2013Dallas",210,-137,-275,590,-678],
+["#379bf5","Air Coryell",42,-471,-255,-361,323],
+["#86a83f","John Fox",233,-235,-913,-184,35],
+["#f9ab1d","Iowa",262,125,681,-187,1039],
+["#b58bc9","Bowden",266,-390,870,-40,1445],
+["#c9bd8f","Bobby Ross",213,991,307,898,525],
+["#49d158","Hurry-up",203,80,396,51,1039],
+["#c874ec","Utah",158,983,-387,1002,-243],
+["#c09d36","Bison",288,110,-1015,-186,-973],
+["#fed8c4","Stanford",75,-1500,-294,-1061,358],
+["#3cb9ff","Paul Brown",0,-770,-725,-163,-693],
+["#1ee6fa","Gillman",364,-108,-539,-169,-291],
+["#a0a8d1","Landry",208,-808,157,-1016,30],
+["#ed62c1","Bryant",377,1560,-20,1198,171],
+["#82a281","Woody Hayes",381,530,-796,828,-1004],
+["#a4da23","Arkansas",384,507,182,822,-183],
+["#ff5991","Nebraska",413,530,-980,667,-1254],
+["#e8d4fe","Don James",256,498,-136,664,104],
+["#24af32","One-back",314,-150,408,-282,784],
+["#ebffc3","USC",412,-442,344,-516,-300],
+["#c0e2bf","Clawson",277,-595,873,-620,1115],
+["#0acdd7","Jackrabbits",403,289,-204,96,-1345],
+["#4bf09b","Oregon",425,782,-39,462,630],
+["#e1e119","TCU",402,-205,596,-293,1436]],
+coaches: `Paul Brown|27||-770|-597|-163|-565|
+Bill Parcells|1|d|524|-348|183|-891|
+Bill Belichick|8|d|1067|60|289|-224|
+Nick Saban|0|d|452|550|185|102|
+Lane Kiffin|10|o|-74|272|229|531|48
+Kirby Smart|0|d|573|623|301|177|3
+Steve Sarkisian|10|o|-165|206|138|464|48
+Dan Lanning|0|d|661|610|389|191|5
+Mario Cristobal|0|o|459|474|221|25|3
+Jimbo Fisher|21|o|-446|922|-96|1497|430
+Mark Dantonio|0|d|559|559|278|113|3
+Mel Tucker|0|d|364|590|37|182|3
+Will Muschamp|0|d|276|563|45|55|3
+Jeremy Pruitt|0|d|547|495|309|49|3
+Brian Daboll|8|o|1068|136|290|-148|2
+Bill O\u2019Brien|8|o|1156|107|378|-177|2
+Josh McDaniels|8|o|1028|-23|249|-307|2
+Mike Vrabel|8|d|1156|171|378|-113|15
+Romeo Crennel|1|d|436|-276|95|-819|1
+Charlie Weis|1|o|530|-272|189|-815|1
+Sean Payton|11|o|28|-699|-16|-1557|
+Todd Bowles|1|d|436|-340|95|-883|1
+Al Groh|1|d|618|-275|277|-819|1
+Eric Mangini|8|d|980|169|202|-115|2
+Joe Judge|8||979|105|200|-179|2
+Matt Patricia|8|d|979|41|201|-243|2
+Brian Flores|8|d|1204|-21|425|-305|2
+Bill Walsh|2|o|-847|-193|-693|-600|
+Mike Holmgren|2|o|-935|-200|-781|-611|27
+Andy Reid|2|o|-1039|-72|-882|-460|28
+George Seifert|2|d|-925|-269|-714|-676|27
+Mike Shanahan|3|o|-1211|328|-620|83|
+Kyle Shanahan|3|o|-1180|404|-589|159|31
+Sean McVay|9|o|-1129|673|-693|428|
+Matt LaFleur|3|o|-1123|265|-532|21|31
+Mike McDaniel|3|o|-1211|252|-620|7|31
+Kevin O\u2019Connell|9|o|-1149|749|-712|504|33
+Zac Taylor|9|o|-1041|720|-605|475|33
+Doug Pederson|2|o|-847|-117|-693|-524|29
+John Harbaugh|12||-1486|117|-1024|-166|
+Jon Gruden|2|o|-1013|-264|-802|-675|28
+Sean McDermott|2|d|-863|-53|-794|-483|29
+Don Coryell|18|o|-363|-63|-253|515|
+Joe Gibbs|18|o|-451|-109|-341|469|42
+Chuck Noll|28|d|-196|-456|-257|-208|364
+Tony Dungy|5|d|-425|-573|-558|-1008|
+Lovie Smith|5|d|-513|-541|-646|-976|45
+Mike Tomlin|5|d|-425|-497|-558|-932|45
+Pete Carroll|10|d|-75|196|228|455|
+Dan Quinn|10|d|14|258|317|516|48
+Hal Mumme|4|o|-460|657|-742|841|
+Mike Leach|4|o|-548|672|-830|856|50
+Bob Stoops|13|d|498|926|85|841|
+Lincoln Riley|4|o|-636|609|-918|793|51
+Sonny Dykes|4|o|-636|673|-918|857|51
+Kliff Kingsbury|4|o|-575|544|-857|728|206
+Josh Heupel|13|o|498|850|85|765|52
+Dennis Green|2|o|-759|-123|-605|-526|27
+Brian Billick|2|o|-661|-190|-507|-590|57
+Gary Kubiak|3|o|-1299|380|-708|135|31
+Robert Saleh|3|d|-1387|376|-796|131|59
+DeMeco Ryans|3|d|-1302|444|-711|199|32
+Bobby Slowik|3|o|-1299|316|-708|71|31
+Klint Kubiak|3|o|-1387|312|-796|67|59
+Klay Kubiak|3|o|-1038|457|-447|213|32
+Mike LaFleur|3|o|-1126|468|-535|223|32
+Raheem Morris|10|d|102|288|405|547|49
+Joe Brady|2|o|-914|75|-792|-355|41
+Jeff Hafley|3|d|-1092|393|-501|149|32
+Aaron Glenn|11|d|122|-702|72|-1560|20
+Jesse Minter|12|d|-1398|132|-936|-152|39
+Todd Monken|12|o|-1574|131|-1112|-153|39
+Mike McCarthy|14|o|-1088|-480|-973|-926|
+Shane Steichen|2|o|-738|11|-616|-396|129
+Liam Coen|9|o|-1217|685|-781|440|33
+Jim Harbaugh|26|o|-1500|-166|-1061|486|
+Brian Schottenheimer|15|o|-432|-878|-473|-1324|201
+Nick Sirianni|2|o|-650|5|-528|-398|129
+Ben Johnson|11|o|243|-647|164|-1510|79
+Dan Campbell|11|o|155|-638|76|-1496|20
+Kevin Stefanski|2|o|-1199|-161|-1066|-592|240
+Dave Canales|10|o|-25|120|278|379|48
+Kellen Moore|14|o|-1176|-512|-1061|-958|72
+Mike Macdonald|12|d|-1486|41|-1024|-242|39
+Mike Locksley|0|o|371|462|133|26|3
+Nathaniel Hackett|3|o|-1035|324|-444|79|34
+Nick Rallis|2|d|-562|2|-440|-398|108
+Tommy Rees|2|o|-1287|-199|-1154|-619|80
+Jeff Ulbrich|10|d|-113|120|190|379|48
+Declan Doyle|11|o|62|-775|16|-1633|20
+Anthony Weaver|12|d|-1398|68|-936|-216|39
+Pete Carmichael|11|o|-60|-692|-106|-1574|20
+Jim Leonhard|20|d|301|835|-207|1241|265
+Brad Idzik|10|o|-162|334|141|592|48
+Ejiro Evero|6|d|-845|622|-815|1496|132
+Press Taylor|2|o|-775|-53|-618|-460|38
+Dennis Allen|11|d|-109|-628|-104|-1510|20
+Dan Pitcher|9|o|-1061|784|-624|539|37
+Al Golden|1|d|706|-275|365|-818|22
+Travis Switzer|12|o|-1574|67|-1112|-217|39
+Mike Rutenberg|10|d|151|160|454|419|138
+Klayton Adams|2|o|-826|11|-704|-396|129
+Christian Parker|6|d|-772|543|-742|1417|132
+Davis Webb|11|o|-21|-623|-100|-1446|20
+Vance Joseph|11|d|-114|-756|-160|-1638|20
+Drew Petzing|2|o|-1303|-135|-1154|-555|80
+Kelvin Sheppard|11|d|156|-574|78|-1432|79
+Adam Stenavich|3|o|-1202|188|-611|-57|34
+Jonathan Gannon|2|d|-599|-62|-442|-462|129
+Nick Caley|8|o|940|-23|161|-307|2
+Matt Burke|16|d|-392|216|323|-497|222
+Jim Bob Cooter|5|o|-248|-605|-381|-1040|246
+Lou Anarumo|9|d|-973|784|-536|539|37
+Grant Udinski|9|o|-953|656|-516|411|123
+Anthony Campanile|3|d|-1290|188|-699|-57|35
+Eric Bieniemy|2|o|-951|-72|-794|-419|29
+Steve Spagnuolo|2|d|-1090|56|-970|-501|29
+Andrew Janocko|3|o|-1390|442|-799|198|59
+Rob Leonard|8|d|1244|53|466|-231|134
+Chris O\u2019Leary|12|d|-1426|196|-964|-88|70
+Nate Scheelhaase|9|o|-1140|597|-704|352|33
+Chris Shula|9|d|-1052|592|-616|347|33
+Sean Duggan|3|d|-1114|201|-523|-43|34
+Wes Phillips|9|o|-1041|656|-605|411|33
+Zak Kuhr|8|d|1107|235|329|-49|17
+Doug Nussmeier|14|o|-1000|-511|-884|-957|72
+Brandon Staley|6|d|-771|695|-740|1569|132
+Matt Nagy|2|o|-935|-136|-781|-547|29
+Dennard Wilson|16|d|-568|245|147|-468|220
+Frank Reich|2|o|-687|-59|-530|-462|38
+Brian Duker|11|d|238|-711|192|-1574|69
+Sean Mannion|3|o|-1026|260|-435|15|34
+Vic Fangio|6|d|-757|619|-727|1493|
+Brian Angelichio|9|o|-964|592|-528|347|123
+Patrick Graham|8|d|1155|43|377|-241|2
+Brian Fleury|3|o|-1123|329|-532|85|32
+Aden Durde|10|d|102|224|405|483|49
+Zac Robinson|9|o|-1228|621|-792|376|33
+Gus Bradley|10|d|13|194|316|452|48
+David Blough|10|o|14|322|317|580|49
+Daronte Jones|9|d|-1237|749|-800|504|36
+Mike Norvell|23|o|80|600|51|1243|203
+Dave Doeren|20|d|301|771|-180|1113|155
+Tavita Pritchard|26|o|-1587|-83|-1149|569|287
+Tony Elliott|21|o|-182|1069|168|1644|145
+Dabo Swinney|21|o|-182|1005|168|1580|267
+Brent Key|22|o|815|446|722|663|285
+Jeff Brohm|35|o|-350|482|-482|858|278
+Fran Brown|1|d|882|-315|541|-858|161
+James Franklin|22|o|1015|499|922|717|284
+Tosh Lupoi|0|d|283|462|45|-9|3
+Manny Diaz|21|d|-182|877|168|1452|268
+Pat Narduzzi|0|d|723|545|389|127|10
+Rhett Lashlee|23|o|79|448|50|1091|203
+Jake Dickert|25|d|198|-949|-98|-907|288
+Bret Bielema|20|d|213|797|-268|1091|262
+Curt Cignetti|0|o|635|495|397|63|3
+Kirk Ferentz|20|o|103|733|-356|1090|262
+Kyle Whittingham|24|d|1103|-366|1122|-222|
+Pat Fitzgerald||d|-814|98|-766|-135|
+P.J. Fleck|17|o|50|-23|776|-427|166
+Matt Rhule|1||794|-275|453|-818|98
+David Braun|25|d|-66|-933|-362|-890|359
+Ryan Day|7|o|900|-635|488|-1619|197
+Matt Campbell||o|-338|694|-344|612|
+Barry Odom|34|d|586|-20|752|220|257
+Greg Schiano|17|d|48|-87|775|-491|212
+Bob Chesney||d|62|53|-71|-58|
+Jedd Fisch||o|-468|-196|-301|-279|
+Luke Fickell|7|d|988|-591|576|-1575|197
+Brent Brennan|36|o|-654|419|-728|-225|302
+Kenny Dillingham|23|o|168|563|139|1205|141
+Dave Aranda|24|d|1122|-226|1141|-82|290
+Kalani Sitake|24|d|1015|-335|1034|-191|158
+Scott Frost|39|o|811|13|491|682|205
+Scott Satterfield|33|o|360|-828|497|-1102|415
+Deion Sanders|||-673|-392|-776|-859|
+Willie Fritz|||-261|223|29|-104|
+Jimmy Rogers|38|d|290|-152|97|-1293|403
+Lance Leipold|20|o|36|861|-384|1218|264
+Collin Klein|20|o|-51|796|-471|1132|263
+Eric Morris|4|o|-600|737|-882|921|51
+Joey McGuire|1||712|-211|371|-754|161
+Morgan Scalley|24|d|1102|-442|1121|-298|158
+Rich Rodriguez|21|o|-358|1002|-8|1577|267
+Kalen DeBoer||o|710|332|273|697|
+Ryan Silverfield|23|o|-8|555|-37|1197|141
+Alex Golesh|13|o|410|815|-3|730|56
+Jon Sumrall|13|d|674|857|261|773|207
+Will Stein|0|o|748|609|477|162|7
+Pete Golding|0|d|364|526|97|118|3
+Jeff Lebby|13|o|469|1007|56|922|193
+Eliah Drinkwitz|23|o|168|499|139|1141|203
+Brent Venables|13|d|410|943|-3|858|52
+Shane Beamer|22||1079|363|986|580|286
+Mike Elko|37|d|-683|942|-708|1184|277
+Clark Lea|37|d|-771|922|-796|1164|195
+Urban Meyer|7|o|899|-559|487|-1543|
+Monte Kiffin|5|d|-513|-605|-646|-1040|45
+Jim Johnson|2|d|-1127|-73|-882|-524|29
+Tom Coughlin|1|o|700|-339|359|-883|1
+Marty Schottenheimer|15|d|-522|-926|-562|-1373|
+Bruce Arians|15|o|-524|-1002|-564|-1449|201
+Gus Malzahn|23|o|80|524|51|1167|
+Art Briles|4|o|-512|736|-794|920|51
+Chip Kelly|39|o|783|77|462|746|425
+Dana Holgorsen|4|o|-548|608|-830|792|51
+Mark Stoops|13|d|586|814|173|729|394
+Tom Landry|29|d|-808|286|-1016|160|
+Dan Reeves|29|o|-839|362|-1047|236|208
+Jimmy Johnson|17|d|-41|-147|686|-550|
+Dave Wannstedt|17|d|47|-151|774|-555|210
+Butch Davis|17|d|-40|-71|687|-474|210
+Bobby Ross|22|o|991|359|898|577|
+Ernie Zampese|18|o|-363|13|-252|591|42
+Norv Turner|18|o|-275|-70|-165|507|214
+Mike Martz|18|o|-451|-45|-341|533|214
+Dick Vermeil|28|o|-18|-386|-78|-138|365
+Jim Fassel||o|75|-370|-4|-691|
+Buddy Ryan|16|d|-489|162|226|-551|
+Jeff Fisher|16|d|-577|181|138|-532|219
+Gregg Williams|16|d|-665|120|49|-593|220
+Jim Schwartz|16|d|-480|238|235|-475|220
+Rex Ryan|16|d|-401|151|314|-563|219
+Mike Pettine|16|d|-313|152|402|-561|223
+Anthony Lynn|16|o|-471|86|244|-627|223
+Wade Phillips|28|d|68|-450|7|-202|368
+Bill Cowher|15|d|-610|-900|-650|-1347|201
+Dick LeBeau|15|d|-700|-996|-741|-1443|227
+Dom Capers|15|d|-696|-804|-737|-1251|227
+Marvin Lewis|15|d|-520|-850|-561|-1297|227
+Ken Whisenhunt|15|o|-608|-837|-649|-1283|227
+Mike Zimmer|15|d|-519|-786|-560|-1233|230
+John Fox|19|d|-235|-861|-184|87|
+Jack Del Rio|19|d|-235|-785|-184|163|233
+Mike Smith|19|d|-259|-721|-207|227|234
+Mike McCoy|19|o|-323|-819|-272|129|233
+Adam Gase|19|o|-147|-841|-96|107|233
+Steve Mariucci|2|o|-1101|-265|-890|-716|28
+Ray Rhodes|2|d|-759|-187|-605|-590|27
+Brad Childress|2|o|-1111|-137|-970|-565|29
+Pat Shurmur|2|o|-1090|-8|-973|-373|29
+Jay Gruden|2|o|-1116|-353|-915|-780|40
+Bill Callahan|2|o|-940|-333|-739|-740|40
+Jim L. Mora|2|d|-1199|-225|-1066|-656|238
+Leslie Frazier|2|d|-1002|56|-880|-332|29
+Jim Caldwell|5|o|-336|-605|-469|-1040|45
+Todd Haley|1|o|438|-468|96|-1011|1
+Tony Sparano|1|o|436|-404|95|-947|1
+Jason Garrett||o|-418|-309|-343|-462|
+Ben McAdoo|14|o|-1000|-447|-885|-893|72
+Joe Philbin|14|o|-1177|-448|-1061|-894|72
+Doug Marrone|11|o|67|-623|-12|-1481|20
+Chuck Pagano|17|d|-129|-90|597|-493|212
+Arthur Smith|8|o|1244|117|466|-167|17
+Earle Bruce|31|o|618|-676|916|-884|381
+Don James|34|d|498|11|664|251|
+Gary Pinkel|34|o|498|-65|664|175|256
+George Perles|28|d|-284|-427|-345|-179|44
+Lou Holtz||o|159|85|109|-173|
+LaVell Edwards||o|-314|-349|-353|-539|
+Jim Tressel|31|o|531|-744|829|-952|255
+Hayden Fry|20|o|125|809|-295|1167|
+Bill Snyder|20||37|797|-383|1154|262
+Barry Alvarez|20|d|125|885|-296|1243|262
+Paul Chryst|20|o|213|861|-207|1177|264
+Bobby Bowden|21|o|-270|918|80|1493|
+Tommy Bowden|21|o|-270|994|80|1569|266
+Mark Richt|21|o|-182|941|168|1516|266
+Steve Spurrier||o|309|66|333|-414|
+Mack Brown||o|166|-18|65|-271|
+Gene Chizik|17|d|2|-287|729|-690|395
+Les Miles|31|o|527|-592|825|-800|382
+Mike Gundy|31|o|618|-612|916|-820|272
+Gary Patterson|40|d|-206|729|-294|1569|402
+Chris Petersen|39|o|782|229|461|898|425
+Brian Kelly||o|-1021|171|-812|1|
+Dave Clawson|37|o|-595|925|-620|1167|
+Bobby Petrino|35|o|-262|524|-394|900|391
+Todd Graham||d|-4|707|-48|1103|
+Dan Mullen|7|o|987|-527|575|-1511|197
+Charlie Strong|7|d|899|-483|487|-1467|197
+Kevin Sumlin|13|o|586|942|173|857|52
+Ed Orgeron|10|d|-163|270|140|528|48
+Ralph Friedgen|22|o|991|435|898|653|213
+George O\u2019Leary|22|d|903|411|810|629|213
+Frank Beamer|22||1079|427|986|644|213
+David Shaw|26|o|-1499|-90|-1061|562|75
+Craig Bohl|25|d|110|-934|-186|-891|
+Chris Klieman|25|d|22|-963|-274|-921|288
+Gary Andersen|24|d|1103|-290|1122|-146|158
+Dick Jauron|1|d|702|-403|360|-947|200
+Herm Edwards|5|d|-337|-541|-470|-976|45
+Jim Haslett|15|d|-700|-932|-740|-1379|227
+Mike Sherman|2|o|-1023|-136|-869|-588|28
+Mike Mularkey|15|o|-698|-868|-738|-1315|227
+Mike Tice|2|o|-671|-126|-517|-526|57
+Chan Gailey|15|o|-612|-964|-652|-1411|227
+Dave McGinnis|16|d|-577|117|137|-596|220
+Mike Nolan|29|d|-896|284|-1104|157|209
+Hue Jackson|15|o|-431|-814|-472|-1260|230
+Jim E. Mora|34|d|410|12|576|251|256
+Mike Riley|36|o|-566|460|-640|-184|392
+Dave Campo|17|d|-129|-218|598|-621|210
+Rod Marinelli|5|d|-424|-649|-557|-1084|45
+Mike Munchak|16|o|-665|184|50|-529|220
+Dirk Koetter|34|o|586|44|752|284|390
+Matt Eberflus|5|d|-407|-713|-540|-1148|304
+Tom Cable|10|o|-201|142|102|400|48
+Mike Singletary|29|d|-927|348|-1135|221|299
+Scott Linehan|35|o|-279|396|-411|772|391
+Chris Palmer|1|o|612|-355|271|-898|1
+Gunther Cunningham|15|d|-436|-1006|-476|-1452|201
+Marty Mornhinweg|2|o|-1178|31|-970|-437|29
+Dennis Erickson|35|o|-174|465|-306|841|
+Jim Zorn|2|o|-1023|-200|-890|-652|28
+Marc Trestman|2|o|-852|-333|-651|-740|30
+Steve Wilks|2|d|-1303|-71|-1146|-491|354
+Antonio Pierce|5|d|-249|-541|-382|-976|292
+Vince Tobin|29|d|-773|209|-981|82|325
+Brian Callahan|9|o|-953|720|-517|475|37
+Bruce Coslet|2|o|-764|-333|-538|-718|333
+Jim Tomsula|26|d|-1588|-147|-1149|505|75
+David Culley|2|o|-1215|-33|-1058|-464|29
+Jerod Mayo|8|d|1116|-21|337|-305|2
+Mike Ditka|29|o|-861|210|-1069|84|208
+Art Shell|18|o|-325|-267|-215|311|374
+Cam Cameron|15|o|-434|-942|-474|-1388|201
+Rob Chudzinski|17|o|-128|-26|599|-429|212
+Freddie Kitchens|15|o|-607|-773|-648|-1219|231
+Ray Perkins|1|o|614|-419|272|-962|1
+Ron Erhardt|1|o|526|-424|184|-967|1
+Paul Hackett|2|o|-749|-251|-538|-654|27
+Sam Wyche|2|o|-837|-269|-626|-676|27
+Jim Bates|17|d|135|-177|862|-580|211
+Darrell Bevell|2|o|-1111|-201|-978|-629|294
+Rich Bisaccia|2||-1028|-329|-827|-780|40
+Perry Fewell|1|d|788|-339|447|-882|200
+Aaron Kromer|2|o|-1189|-289|-978|-693|40
+Terry Robiskie|18|o|-275|-6|-164|571|215
+Jerry Rosburg|12||-1514|195|-1052|-89|39
+Jeff Saturday||o|-277|295|-161|-25|
+Giff Smith|15|d|-612|-1028|-653|-1475|297
+Eric Studesville|1|o|703|-467|361|-1011|291
+Chris Tabor|2||-914|11|-706|-460|127
+Emmitt Thomas|2|d|-661|-254|-450|-654|239
+Joe Vitt|11|d|-26|-775|-72|-1638|20
+John Fassel|16||-656|248|59|-465|220
+Darren Rizzi|11||150|-766|104|-1624|20
+Thomas Brown|21|o|-94|931|256|1506|268
+Mike Kafka|2|o|-1002|-8|-882|-396|29
+Marcus Freeman|7|d|1076|-590|664|-1574|169
+Jason Eck|38|o|290|0|97|-1141|403
+Lance Taylor||o|-571|-153|-437|-220|
+Ron Rivera|2|d|-1215|-97|-1058|-528|29
+Glenn Schumann|0|d|499|690|232|243|5
+Philip Rivers||o|113|-295|-260|-35|
+Jeff Traylor||o|591|410|412|303|
+Jay Hill|24|d|1191|-335|1210|-192|158
+Matt Entz|25|d|22|-899|-274|-857|289
+Todd Wash|10|d|-201|78|102|336|48
+Teryl Austin|5|d|-407|-433|-540|-868|47
+Shane Day||o|-667|-322|-801|-66|
+Don Shula|27|d|-682|-618|-75|-585|409
+Sid Gillman|28|o|-108|-487|-169|-239|
+George Allen|28|d|-106|-411|-166|-163|364
+Marv Levy|28||-194|-392|-254|-144|365
+Ted Marchibroda|28|o|-106|-347|-166|-99|365
+Bum Phillips|28|d|-20|-475|-81|-227|364
+Jack Pardee||d|-517|-319|92|-665|
+Bud Grant||d|-686|338|7|-347|
+Jerry Burns||o|-523|-397|-261|-371|
+Chuck Knox|27|o|-770|-457|-164|-425|408
+Forrest Gregg||o|-534|-467|-285|-1053|
+Tom Flores|18|o|-355|-203|-245|375|407
+Jerry Glanville||d|-19|473|98|-381|
+Ray Handley|1|o|442|-212|101|-755|1
+Bear Bryant|30|o|1440|5|1078|195|
+Gene Stallings|30|d|1352|49|989|240|377
+Howard Schnellenberger|30|o|1440|81|1077|271|377
+Sylvester Croom|30|o|1352|-15|990|176|377
+Woody Hayes|31|o|530|-668|828|-876|
+Bo Schembechler|31|o|441|-657|739|-865|381
+Bill McCartney|31|d|439|-593|737|-801|382
+Frank Broyles|32|o|435|234|750|-131|
+Barry Switzer|32|o|523|246|838|-118|384
+Johnny Majors|32|o|347|274|662|-90|384
+Jackie Sherrill|32|d|347|210|662|-154|386
+R.C. Slocum|32|d|374|146|688|-218|387
+Bob Davie|32|d|259|211|574|-154|387
+Bob Stull|34|o|498|87|664|327|256
+John L. Smith|35|d|-262|460|-394|836|314
+John Robinson|36|o|-566|396|-640|-248|412
+Bruce Snyder|36|o|-583|332|-658|-312|392
+Mike Stoops|13|d|586|878|173|793|52
+Tommy Tuberville|17|d|47|-215|774|-619|210
+Larry Coker|17|o|-38|-7|688|-410|212
+Joe Paterno|||167|-432|-3|-789|
+Tom Osborne|33|o|394|-956|531|-1230|413
+Dick MacPherson||d|681|-111|493|-431|
+Paul Pasqualoni||d|344|-261|4|-867|
+Ron McBride||o|804|-188|783|-269|
+Dennis Franchione|40|o|-205|653|-293|1493|
+John Stiegelmeier|38|d|289|-76|96|-1217|
+George Halas||o|188|-361|-166|-355|
+Vince Lombardi||o|-957|-612|-354|-93|
+Jim Lee Howell|||-1273|47|-906|162|
+John Madden|18|d|-361|-139|-251|439|42
+Weeb Ewbank|27|o|-770|-521|-164|-489|0
+Blanton Collier|27||-770|-673|-164|-641|0
+Bill Arnsparger|27|d|-858|-628|-252|-596|409
+Red Blaik||o|-931|-701|-470|-142|
+John McKay|36|o|-478|401|-552|-243|
+Bob Devaney|33|o|482|-928|619|-1202|
+Frank Solich|33|o|382|-1020|520|-1294|398
+Jerry Moore|33|o|384|-892|521|-1166|398
+John Ralston||o|207|-291|-349|-611|
+Bill Peterson||o|271|136|499|501|
+Chuck Fairbanks||d|399|-63|485|-739|
+Sam Rutigliano||o|179|-503|-159|-808|
+Kay Stephenson|27|o|-682|-515|-76|-483|372
+Gary Moeller|31||351|-616|649|-824|382
+Lloyd Carr|31|d|442|-721|740|-929|382
+Frank Maloney|31|o|353|-680|651|-888|382
+Phillip Fulmer|32|o|259|275|574|-90|386
+Mike Bellotti|39|o|782|153|462|822|
+Mike Price||o|281|-365|-329|-693|
+Ted Tollner||o|-461|500|-338|48|
+Mike Gottfried||o|273|-504|-82|173|
+Pat Jones|17|d|-129|-154|598|-557|210
+Terry Bowden|21|o|-358|938|-8|1513|266
+Chuck Amato|21|d|-272|842|79|1417|266
+Ron Zook|||323|-432|-56|-415|
+Steve Addazio|7|o|811|-527|399|-1511|197
+Karl Dorrell|3|o|-1299|252|-708|7|31
+Rick Minter||d|-748|416|-335|217|
+Hank Stram||o|241|-786|-263|-760|
+Don McCafferty|27|o|-858|-564|-252|-532|408
+John Rauch||o|-1208|-374|-46|17|
+Red Miller||o|671|-537|368|-677|
+Ray Malavasi|27|d|-858|-500|-252|-468|372
+Raymond Berry||o|-374|409|-364|-759|
+Darrell Royal||o|554|338|-86|255|
+Emory Bellard||o|775|-112|432|-41|
+Ara Parseghian||o|709|-636|830|-733|
+Dan Devine|||-1293|-294|-825|-247|
+Vince Dooley|||-373|773|23|269|
+Danny Ford|30||1528|32|1166|223|377
+Duffy Daugherty|||249|-579|-30|-982|
+Murray Warmath|||-791|-780|-372|146|
+Pat Dye|30|d|1441|-71|1078|119|377
+Terry Donahue|||-374|284|-465|-790|
+Hugh Freeze||o|15|929|488|49|
+Bryan Harsin|39|o|870|165|550|835|275
+Tom Herman|7|o|811|-591|399|-1575|197
+Sam Pittman|0|o|587|687|320|255|5
+Billy Napier|0|o|485|626|213|178|3
+Jim McElwain|0|o|309|654|125|182|3
+Butch Jones||o|683|399|10|361|
+Houston Nutt|17|o|-217|-154|510|-558|429
+Derek Dooley|0|o|397|654|133|246|3
+Matt Luke|32|o|460|310|774|-54|514
+Joe Moorhead||o|803|324|559|-230|
+Derek Mason|26|d|-1411|-125|-973|526|287
+Kevin Wilson|13|o|409|879|-3|794|52
+Tom Allen||d|116|958|46|522|
+Randy Edsall|1|d|790|-403|448|-946|200
+DJ Durkin|26|d|-1412|-189|-973|462|75
+Brady Hoke|31|d|354|-744|652|-952|422
+Sherrone Moore|26|o|-1500|-242|-1061|410|75
+Jonathan Smith|39|o|870|229|549|899|275
+Jerry Kill|40|d|-117|712|-205|1552|402
+Bo Pelini|10|d|63|130|366|388|48
+Mark Helfrich|39|o|871|101|550|771|205
+Willie Taggart|26|o|-1588|-211|-1149|441|75
+Danny Hope|30|o|1446|145|1083|335|379
+Darrell Hazell|31|o|619|-740|917|-948|261
+Ryan Walters|34|d|586|-84|752|156|165
+Kyle Flood|17|o|136|-113|863|-516|166
+Chris Ash|20|d|191|733|-298|1026|155
+Rick Neuheisel||o|-863|435|-404|378|
+DeShaun Foster|39|o|695|52|374|722|205
+Clay Helton|10|o|-74|336|229|595|4
+Chad Morris|21|o|-94|995|256|1570|145
+Joker Phillips||o|-14|630|-94|345|
+Zach Arnett||d|4|1025|-290|923|
+Robbie Caldwell|21|o|-270|1058|80|1633|145
+Tim Beckman||d|869|-113|597|49|
+Bill Cubit||o|231|-865|536|-305|
+Bill Lynch||o|-464|803|-102|423|
+Tim Brewster||o|-65|862|-1|437|
+Tracy Claeys|40|d|-117|648|-205|1488|471
+Scott Shafer|11|d|44|-559|-10|-1417|252
+Dino Babers|4|o|-556|801|-838|985|204
+Mike London|1|d|611|-208|270|-751|22
+Bronco Mendenhall||d|-934|515|-71|519|
+Justin Fuente|40|o|-160|793|-248|1633|274
+Brent Pry|22|d|985|563|892|781|149
+Jim Grobe||d|365|1055|-48|970|
+Dan Hawkins|34|o|586|108|752|348|306
+Jon Embree|3|o|-1214|468|-623|223|32
+Mike MacIntyre|32|d|284|339|598|-26|514
+Tony Levine|13||557|1006|144|921|282
+Major Applewhite||o|897|-213|636|-330|
+Paul Rhoads||d|986|236|750|40|
+Turner Gill|33|o|306|-956|443|-1230|398
+David Beaty|13|o|674|921|261|837|282
+Matt Wells||o|960|-130|516|330|
+Bill Stewart|21|o|-446|986|-96|1561|184
+Neal Brown||o|692|689|572|170|
+Jimmy Lake|39|d|694|180|373|850|275
+Frank Spaziani||d|-76|-1012|-40|-1254|
+Jeff Tedford|39|o|694|116|374|786|425
+Justin Wilcox|39|d|694|244|373|914|275
+David Cutcliffe|32|o|372|338|686|-26|386
+Paul Johnson||o|-178|-984|-254|-1194|
+Geoff Collins|7|d|1075|-526|663|-1510|280
+Randy Shannon|17|d|-41|-223|686|-626|210
+Tom O\u2019Brien||o|731|-719|4|-1061|
+Larry Fedora||o|585|-851|603|-737|
+June Jones||o|225|954|743|-342|
+Troy Taylor||o|-364|548|839|-344|`,
 teams: `New York Giants
 Cleveland Browns
 Alabama
@@ -695,6 +712,7 @@ North Carolina
 West Virginia
 Murray State
 The Citadel
+New Haven
 Army
 Whittier
 San Diego State
@@ -706,433 +724,433 @@ Ohio
 South Florida
 Southern Illinois
 New Mexico`,
-links: `1 2.0.81.9 18.0.83.7 19.9.93.3 20.13.103.2 21.13.105.1 22.9.93.3 23.14.97.2 200.0.88.2 331.0.83.7 330.9.93.3 225.13.105.1 232.13.103.3 247.13.104.2 248.13.103.3 311.9.93.3 329.13.106.0 359.0.84.6 383.13.105.1 484.13.103.3
-2 3.1.91.3 14.9.100.6 15.9.107.4 16.9.112.9 18.9.101.3 19.9.100.4 22.14.97.2 23.9.100.5 24.9.112.7 25.9.104.13 26.9.108.10 109.9.115.7 134.9.109.6 155.9.118.1 157.1.93.2 168.9.120.0 229.9.108.0 278.145.126.0 324.9.119.4 329.145.125.0
-3 4.2.114.2 5.2.107.8 6.2.119.1 7.2.115.0 8.2.113.3 9.5.100.4 10.6.95.4 11.6.97.1 12.5.101.3 13.2.107.5 14.6.98.1 15.2.121.1 24.2.109.2 84.2.116.2 87.2.123.0 125.2.112.1 146.2.116.2 150.2.114.4 156.2.107.3 190.2.118.4 22.1.92.0 49.35.105.1 16.6.99.0 229.35.106.0 231.2.123.0 237.5.100.2 241.6.95.2 249.35.105.1 252.2.121.0 281.2.123.0 295.35.106.0 310.35.105.0 329.5.100.0 336.2.107.1 338.2.108.7 377.2.119.1 439.2.113.3 440.2.108.3 441.2.118.2 443.5.100.4 461.2.119.1 486.2.119.1 499.2.107.0
-48 4.3.101.5 6.3.105.3 49.27.113.1 60.27.111.2 76.27.118.2 81.27.110.12 88.27.110.1 93.27.119.3 118.48.125.0 134.48.125.0 138.27.110.2 168.27.110.0 205.48.125.0 214.9.98.1 251.48.125.0 283.3.101.3 308.27.111.6 343.27.111.1 455.9.97.2
-5 7.4.118.3 11.4.116.2 12.4.121.3 71.4.120.2 148.4.122.1 194.4.116.1 13.2.110.2 150.2.115.0 338.4.116.10 438.4.116.3 444.4.120.1
-18 11.1.105.3 14.10.112.0 77.10.112.0 90.11.118.2 23.9.101.3 111.10.112.0 16.9.102.1 17.11.114.2 225.1.107.1 315.10.112.0 328.1.107.1
-6 12.7.126.0 125.21.109.2 66.22.117.1 150.21.112.1 207.7.126.0 265.7.123.0 274.7.122.0 461.7.121.5 465.3.114.1 492.7.125.0 496.3.114.1
-9 13.8.113.0 102.47.118.0 195.47.118.3 207.8.110.2 278.47.123.0 416.47.122.1 450.47.122.1 473.8.113.4
-23 14.1.109.1 49.14.107.1 76.14.106.2 94.17.115.0 243.14.108.0 307.1.109.1 484.14.107.0
-17 16.9.125.1 124.51.120.3 90.11.117.0 34.51.118.0 222.51.121.1 250.9.125.0 252.9.125.1 254.51.118.2 293.51.120.1
-15 17.11.114.3 18.11.114.5 90.11.116.4 252.50.124.0 328.50.124.2 383.11.115.0
-12 19.12.111.0 49.12.111.1 450.12.111.3 467.12.113.0
-22 21.14.100.0 98.45.101.4 18.9.93.3 231.14.100.0 247.14.100.0 299.14.100.0 477.45.101.3
-4 24.15.124.1 190.15.123.2 191.15.120.1 146.2.116.0 8.2.114.2 6.3.105.1 198.15.120.3 283.3.110.3 308.88.107.1 332.88.108.0 450.15.120.1 465.3.110.3 468.15.124.0
-0 27.16.68.7 391.1.49.4 392.1.46.7
+links: `1 2.0.81.9 18.0.83.7 19.9.93.3 20.13.103.2 21.13.105.1 22.9.93.3 23.14.97.2 200.0.88.2 331.0.83.7 330.9.93.3 225.13.105.1 232.13.103.3 247.13.104.2 248.13.103.3 311.9.93.3 329.13.106.0 376.0.84.6 400.13.105.1 501.13.103.3
+2 3.1.91.3 14.9.100.6 15.9.107.4 16.9.112.9 18.9.101.3 19.9.100.4 22.14.97.2 23.9.100.5 24.9.112.7 25.9.104.13 26.9.108.10 109.9.115.7 134.9.109.6 155.9.118.1 157.1.93.2 168.9.120.0 229.9.108.0 278.145.126.0 324.9.119.4 329.145.125.0 334.1.91.2
+3 4.2.114.2 5.2.107.8 6.2.119.1 7.2.115.0 8.2.113.3 9.5.100.4 10.6.95.4 11.6.97.1 12.5.101.3 13.2.107.5 14.6.98.1 15.2.121.1 24.2.109.2 84.2.116.2 87.2.123.0 125.2.112.1 146.2.116.2 150.2.114.4 156.2.107.3 190.2.118.4 22.1.92.0 49.35.105.1 16.6.99.0 229.35.106.0 231.2.123.0 237.5.100.2 241.6.95.2 249.35.105.1 252.2.121.0 281.2.123.0 295.35.106.0 310.35.105.0 329.5.100.0 353.2.107.1 355.2.108.7 394.2.119.1 456.2.113.3 457.2.108.3 458.2.118.2 460.5.100.4 478.2.119.1 503.2.119.1 516.2.107.0
+48 4.3.101.5 6.3.105.3 49.27.113.1 60.27.111.2 76.27.118.2 81.27.110.12 88.27.110.1 93.27.119.3 118.48.125.0 134.48.125.0 138.27.110.2 168.27.110.0 205.48.125.0 214.9.98.1 251.48.125.0 283.3.101.3 308.27.111.6 335.27.111.6 360.27.111.1 472.9.97.2
+5 7.4.118.3 11.4.116.2 12.4.121.3 71.4.120.2 148.4.122.1 194.4.116.1 13.2.110.2 150.2.115.0 355.4.116.10 455.4.116.3 461.4.120.1
+18 11.1.105.3 14.10.112.0 77.10.112.0 90.11.118.2 23.9.101.3 111.10.112.0 16.9.102.1 17.11.114.2 225.1.107.1 315.10.112.0 328.1.107.1 339.1.105.1 340.1.105.1 345.10.112.0
+6 12.7.126.0 125.21.109.2 66.22.117.1 150.21.112.1 207.7.126.0 265.7.123.0 274.7.122.0 478.7.121.5 482.3.114.1 509.7.125.0 513.3.114.1
+9 13.8.113.0 102.47.118.0 195.47.118.3 207.8.110.2 278.47.123.0 433.47.122.1 467.47.122.1 490.8.113.4
+23 14.1.109.1 49.14.107.1 76.14.106.2 94.17.115.0 243.14.108.0 307.1.109.1 501.14.107.0
+17 16.9.125.1 124.51.120.3 90.11.117.0 34.51.118.0 222.51.121.1 250.9.125.0 252.9.125.1 254.51.118.2 293.51.120.1 349.9.125.1
+15 17.11.114.3 18.11.114.5 90.11.116.4 252.50.124.0 328.50.124.2 400.11.115.0
+12 19.12.111.0 49.12.111.1 349.134.119.0 467.12.111.3 484.12.113.0
+22 21.14.100.0 98.45.101.4 18.9.93.3 231.14.100.0 247.14.100.0 299.14.100.0 494.45.101.3
+4 24.15.124.1 190.15.123.2 191.15.120.1 146.2.116.0 8.2.114.2 6.3.105.1 198.15.120.3 283.3.110.3 308.88.107.1 332.88.108.0 347.88.108.0 467.15.120.1 482.3.110.3 485.15.124.0
+0 27.16.68.7 408.1.49.4 409.1.46.7
 27 28.17.86.2 30.17.80.8 57.17.86.2 239.17.81.7 321.17.80.0 332.17.83.2 333.17.79.3
-30 28.17.89.2 31.17.92.2 48.17.95.1 40.17.90.0 59.17.94.0 220.17.92.1 236.44.100.1 239.17.89.2 316.17.95.1 455.17.94.2
-28 29.18.92.6 40.18.92.2 238.18.92.3 239.27.103.4 244.27.107.1 291.18.92.2 294.18.97.1 313.18.95.1 315.27.101.6 344.27.103.3
-29 38.19.109.3 39.19.99.8 41.19.101.9 115.10.113.9 116.10.119.7 127.10.113.4 21.19.112.0 199.19.99.9 240.19.99.6 241.19.99.9 245.19.99.3 291.19.110.0 313.19.103.9 323.19.99.13 337.19.99.4
-40 32.20.104.1 33.20.108.0 47.20.102.3 66.20.102.3 85.20.106.1 94.20.107.1 138.20.106.2 20.19.97.0 198.20.102.6 332.20.105.2 242.20.102.6 243.88.98.3 287.88.98.3 304.20.102.3 308.48.120.1 316.88.101.0 320.88.118.0 343.20.107.1 493.20.106.1
-31 32.21.110.3 33.21.110.3 34.21.110.3 35.21.111.2 59.33.95.10 62.21.111.2 66.21.112.1 168.33.108.0 225.33.100.2 239.33.101.1 293.21.110.3 326.143.88.1 417.33.100.2 473.33.105.1 483.21.110.0
-32 34.21.110.3 35.17.117.4 60.17.117.3 61.17.117.5 62.17.117.5 63.17.123.0 64.17.121.5 65.17.117.3 66.17.126.0 68.17.117.1 107.17.117.1 126.17.124.0 135.17.119.6 138.17.125.0 133.1.114.0 100.17.120.0 33.21.110.3 225.17.122.1 307.17.126.0 317.17.123.0 345.17.119.1 483.17.117.4
-49 32.22.115.1 34.22.115.1 35.22.115.1 6.22.117.1 55.32.124.1 65.22.115.1 66.22.115.5 88.22.115.5 136.13.121.2 139.32.124.2 140.32.126.0 143.32.124.1 60.27.113.0 150.22.120.0 225.32.124.2 295.22.119.0 306.22.119.1 461.22.117.1
-33 34.23.117.0 37.23.117.1 36.23.120.1 55.23.126.0 65.23.123.2 66.23.121.2 74.23.118.2 94.23.117.4 109.23.123.1 120.23.124.2 121.23.117.9 123.23.119.2 126.23.120.0 137.23.119.4 168.23.118.1 174.23.124.0 226.23.117.2 493.23.125.1
-42 43.24.73.4 214.81.79.7 244.81.85.1 312.81.85.1 330.81.78.0 352.81.81.0 390.151.64.2
+30 28.17.89.2 31.17.92.2 48.17.95.1 40.17.90.0 59.17.94.0 220.17.92.1 236.44.100.1 239.17.89.2 316.17.95.1 472.17.94.2
+28 29.18.92.6 40.18.92.2 238.18.92.3 239.27.103.4 244.27.107.1 291.18.92.2 294.18.97.1 313.18.95.1 315.27.101.6 361.27.103.3
+29 38.19.109.3 39.19.99.8 41.19.101.9 115.10.113.9 116.10.119.7 127.10.113.4 21.19.112.0 199.19.99.9 240.19.99.6 241.19.99.9 245.19.99.3 291.19.110.0 313.19.103.9 323.19.99.13 345.10.113.5 350.10.117.4 354.19.99.4
+40 32.20.104.1 33.20.108.0 47.20.102.3 66.20.102.3 85.20.106.1 94.20.107.1 138.20.106.2 20.19.97.0 198.20.102.6 332.20.105.2 242.20.102.6 243.88.98.3 287.88.98.3 304.20.102.3 308.48.120.1 316.88.101.0 320.88.118.0 336.20.102.6 338.20.105.2 360.20.107.1 510.20.106.1
+31 32.21.110.3 33.21.110.3 34.21.110.3 35.21.111.2 59.33.95.10 62.21.111.2 66.21.112.1 168.33.108.0 225.33.100.2 239.33.101.1 293.21.110.3 326.143.88.1 334.33.107.0 339.143.88.1 434.33.100.2 490.33.105.1 500.21.110.0
+32 34.21.110.3 35.17.117.4 60.17.117.3 61.17.117.5 62.17.117.5 63.17.123.0 64.17.121.5 65.17.117.3 66.17.126.0 68.17.117.1 107.17.117.1 126.17.124.0 135.17.119.6 138.17.125.0 133.1.114.0 100.17.120.0 33.21.110.3 225.17.122.1 307.17.126.0 317.17.123.0 362.17.119.1 500.17.117.4
+49 32.22.115.1 34.22.115.1 35.22.115.1 6.22.117.1 55.32.124.1 65.22.115.1 66.22.115.5 88.22.115.5 136.13.121.2 139.32.124.2 140.32.126.0 143.32.124.1 60.27.113.0 150.22.120.0 225.32.124.2 295.22.119.0 306.22.119.1 339.22.115.0 478.22.117.1
+33 34.23.117.0 37.23.117.1 36.23.120.1 55.23.126.0 65.23.123.2 66.23.121.2 74.23.118.2 94.23.117.4 109.23.123.1 120.23.124.2 121.23.117.9 123.23.119.2 126.23.120.0 137.23.119.4 168.23.118.1 174.23.124.0 226.23.117.2 338.23.117.3 342.23.124.2 347.23.117.2 349.23.120.2 510.23.125.1
+42 43.24.73.4 214.81.79.7 244.81.85.1 312.81.85.1 330.81.78.0 369.81.81.0 407.152.64.2
 44 45.25.81.7 233.25.89.2 258.25.72.9
-57 45.26.92.3 58.26.92.6 198.26.92.2 246.82.81.0 296.26.96.5
+57 45.26.92.3 58.26.92.6 198.26.92.2 246.82.81.0 296.26.96.5 345.26.100.1
 45 46.20.96.4 47.20.101.0 129.46.106.2 198.20.96.5 245.46.105.1 246.46.102.6 292.20.96.4 304.20.96.5
 50 51.28.92.4 54.29.99.0 206.28.93.2
-52 51.30.99.0 53.30.115.1 56.30.106.8 193.30.99.12 282.30.103.4 377.30.112.4 447.30.102.8 455.30.104.0 460.30.112.0
-51 53.31.103.6 54.31.100.6 181.62.112.0 172.31.100.2 204.31.100.2 206.31.100.7 468.98.120.2 474.62.118.1
-53 55.3.123.0 194.30.118.2 274.3.126.0 342.3.124.0 377.30.117.1
-39 59.34.114.0 70.34.117.3 71.34.123.2 83.34.114.6 90.34.121.2 99.34.119.6 116.34.113.1 118.34.122.0 127.0.126.0 128.0.126.0 130.34.118.2 132.34.108.1 327.34.108.4 223.34.108.0 224.34.108.0 245.34.116.0 246.34.112.1 253.34.108.3 300.34.108.1 313.34.115.3 315.34.110.0 316.34.115.1 320.0.126.0 323.34.119.1 344.34.111.2 457.34.123.2
-59 32.11.106.3 35.11.106.2 34.11.108.1 60.11.106.4 63.26.120.0 117.26.120.0 104.11.111.2 226.11.111.2 239.11.108.2 294.11.106.1 320.33.115.0 417.11.112.1
-61 62.11.123.1 109.11.125.1 110.11.123.3 64.17.121.0 345.11.123.0
-35 62.35.125.0 90.35.124.1 114.35.122.1 130.35.124.1 132.35.123.0 135.17.121.0 483.35.122.3
-60 65.14.121.1 85.14.123.1 88.14.121.3 100.14.121.3 110.14.121.0 62.17.117.1 14.51.126.0 135.17.119.0 61.17.117.3 68.17.117.1
-20 67.36.117.1 69.36.116.4 79.36.116.4 89.36.119.2 91.36.113.8 92.33.124.1 96.36.115.6 102.33.123.0 103.33.123.3 104.33.123.3 221.36.109.2 252.36.106.2 283.36.108.0 299.36.117.2
-41 67.37.122.3 14.37.118.3 245.37.117.5 323.37.117.1
-34 68.18.124.1 85.18.119.2 102.18.119.1 107.18.119.7 108.18.126.0 114.18.124.0 122.18.124.1 131.18.124.1 37.23.117.0 224.18.119.1
-79 69.38.121.3 78.38.121.3 105.38.126.0 106.38.121.5 112.35.115.0 130.38.121.2 37.35.115.0 225.38.121.0 229.38.121.0 233.38.123.0 287.38.125.1 343.38.121.1
-75 70.39.124.1 83.40.121.0 35.39.126.0 94.17.111.3 119.39.126.0 132.17.111.3 168.40.115.1 114.40.119.0 23.17.113.1 143.70.110.0 237.39.126.0 287.70.107.3 311.17.114.0 322.17.111.3 345.39.124.2 418.39.124.1 440.40.118.0 446.70.110.0 450.70.107.2 452.40.118.5 457.70.107.2 475.70.107.0
+52 51.30.99.0 53.30.115.1 56.30.106.8 193.30.99.12 282.30.103.4 394.30.112.4 464.30.102.8 472.30.104.0 477.30.112.0
+51 53.31.103.6 54.31.100.6 181.62.112.0 172.31.100.2 204.31.100.2 206.31.100.7 485.98.120.2 491.62.118.1
+53 55.3.123.0 194.30.118.2 274.3.126.0 359.3.124.0 394.30.117.1
+39 59.34.114.0 70.34.117.3 71.34.123.2 83.34.114.6 90.34.121.2 99.34.119.6 116.34.113.1 118.34.122.0 127.0.126.0 128.0.126.0 130.34.118.2 132.34.108.1 327.34.108.4 223.34.108.0 224.34.108.0 245.34.116.0 246.34.112.1 253.34.108.3 300.34.108.1 313.34.115.3 315.34.110.0 316.34.115.1 320.0.126.0 323.34.119.1 340.34.108.10 361.34.111.2 474.34.123.2
+59 32.11.106.3 35.11.106.2 34.11.108.1 60.11.106.4 63.26.120.0 117.26.120.0 104.11.111.2 226.11.111.2 239.11.108.2 294.11.106.1 320.33.115.0 343.33.115.1 434.11.112.1
+61 62.11.123.1 109.11.125.1 110.11.123.3 64.17.121.0 362.11.123.0
+35 62.35.125.0 90.35.124.1 114.35.122.1 130.35.124.1 132.35.123.0 135.17.121.0 335.35.122.3 343.35.122.3 500.35.122.3
+60 65.14.121.1 85.14.123.1 88.14.121.3 100.14.121.3 110.14.121.0 62.17.117.1 14.51.126.0 135.17.119.0 61.17.117.3 68.17.117.1 347.51.126.0
+20 67.36.117.1 69.36.116.4 79.36.116.4 89.36.119.2 91.36.113.8 92.33.124.1 96.36.115.6 102.33.123.0 103.33.123.3 104.33.123.3 221.36.109.2 252.36.106.2 283.36.108.0 299.36.117.2 338.36.108.3 346.36.106.5 348.36.119.2
+41 67.37.122.3 14.37.118.3 245.37.117.5 323.37.117.1 338.37.122.3 339.37.118.0 344.37.125.0
+34 68.18.124.1 85.18.119.2 102.18.119.1 107.18.119.7 108.18.126.0 114.18.124.0 122.18.124.1 131.18.124.1 37.23.117.0 224.18.119.1 336.18.122.3
+79 69.38.121.3 78.38.121.3 105.38.126.0 106.38.121.5 112.35.115.0 130.38.121.2 37.35.115.0 225.38.121.0 229.38.121.0 233.38.123.0 287.38.125.1 350.38.126.0 360.38.121.1
+75 70.39.124.1 83.40.121.0 35.39.126.0 94.17.111.3 119.39.126.0 132.17.111.3 168.40.115.1 114.40.119.0 23.17.113.1 143.70.110.0 237.39.126.0 287.70.107.3 311.17.114.0 322.17.111.3 362.39.124.2 435.39.124.1 457.40.118.0 463.70.110.0 467.70.107.2 469.40.118.5 474.70.107.2 492.70.107.0
 77 73.19.121.1 82.19.124.0 86.19.121.1 102.19.124.1 108.19.121.1 111.19.121.0 125.19.124.0 128.19.121.1 131.19.126.0 132.19.124.2 101.46.119.1 25.19.123.0
-21 74.20.124.0 81.20.123.0 128.14.117.1 137.20.126.0 93.20.123.0 79.35.111.0 281.20.125.0 297.14.115.1 417.14.115.3
-72 76.13.122.2 82.13.120.2 49.13.121.2 94.18.116.0 125.13.120.2 133.18.116.2 134.25.126.0 136.13.121.2 299.13.120.0 224.18.118.0 229.18.109.8 232.13.124.0 250.18.106.7 251.18.106.5 322.13.120.0 415.18.114.4
-25 78.38.119.1 98.38.118.1 111.38.118.0 26.9.112.5 134.9.112.3
+21 74.20.124.0 81.20.123.0 128.14.117.1 137.20.126.0 93.20.123.0 79.35.111.0 281.20.125.0 297.14.115.1 434.14.115.3
+72 76.13.122.2 82.13.120.2 49.13.121.2 94.18.116.0 125.13.120.2 133.18.116.2 134.25.126.0 136.13.121.2 299.13.120.0 224.18.118.0 229.18.109.8 232.13.124.0 250.18.106.7 251.18.106.5 322.13.120.0 347.13.120.4 432.18.114.4
+25 78.38.119.1 98.38.118.1 111.38.118.0 26.9.112.5 134.9.112.3 335.38.119.1
 83 63.27.125.0 117.27.125.0 135.27.126.0 136.27.124.2 90.34.122.1 128.34.123.0 118.34.122.0 245.27.124.2
-68 62.35.126.0 122.50.120.3 114.18.124.0 85.18.125.0 328.50.120.3 487.50.123.0
+68 62.35.126.0 122.50.120.3 114.18.124.0 85.18.125.0 328.50.120.3 344.35.126.0 504.50.123.0
 80 63.26.119.0 87.1.124.1 88.22.126.0 105.1.120.2 117.26.118.1 17.1.124.0 222.1.123.2 243.1.120.3
-65 85.41.126.0 86.41.126.0 120.23.124.1 109.23.123.1 137.23.123.0 344.41.126.0
-138 85.42.115.1 100.42.113.3 60.42.114.2 49.27.109.1 168.42.113.1 252.42.115.1 343.42.113.3
+65 85.41.126.0 86.41.126.0 120.23.124.1 109.23.123.1 137.23.123.0 361.41.126.0
+138 85.42.115.1 100.42.113.3 60.42.114.2 49.27.109.1 168.42.113.1 252.42.115.1 360.42.113.3
 88 85.14.124.0 100.14.121.3 136.22.120.0 150.22.120.0
-70 89.34.126.0 90.34.126.0 119.71.115.1 418.34.126.0
-96 89.36.122.0 91.36.122.1 117.36.124.0 69.36.116.4 63.36.124.0 248.88.113.1 252.36.122.1
-78 89.43.125.0 95.43.125.1 96.43.125.1 115.43.125.0
+70 89.34.126.0 90.34.126.0 119.71.115.1 435.34.126.0
+96 89.36.122.0 91.36.122.1 117.36.124.0 69.36.116.4 63.36.124.0 248.88.113.1 252.36.122.1 348.36.122.2
+78 89.43.125.0 95.43.125.1 96.43.125.1 115.43.125.0 343.43.126.0
 91 67.36.117.1 89.36.119.3
 67 92.37.126.0 133.44.120.1 233.37.126.0
-81 93.44.124.2 94.44.124.2 229.44.124.1 246.44.124.1 343.44.124.2
-66 94.23.121.0 100.22.125.0 137.22.124.1 136.22.120.0 121.23.121.2 88.22.125.0 150.22.120.0 343.20.109.1 493.20.110.1
-85 94.33.122.0 102.33.122.0 107.18.119.2 63.33.122.0 229.33.122.0
+81 93.44.124.2 94.44.124.2 229.44.124.1 246.44.124.1 335.44.126.0 360.44.124.2
+66 94.23.121.0 100.22.125.0 137.22.124.1 136.22.120.0 121.23.121.2 88.22.125.0 150.22.120.0 334.20.109.0 336.20.109.1 360.20.109.1 510.20.110.1
+85 94.33.122.0 102.33.122.0 107.18.119.2 63.33.122.0 229.33.122.0 340.33.122.0
 38 95.19.116.4 110.19.119.1 111.42.122.0 129.19.116.1 115.10.113.2 127.10.113.2 222.19.116.4 236.42.122.2
-129 95.19.116.1 101.46.119.3 108.46.118.2 138.46.122.0 94.44.123.0 77.46.118.2 73.81.114.1 229.44.123.0 233.46.122.0 307.46.118.3 343.44.123.0
+129 95.19.116.1 101.46.119.3 108.46.118.2 138.46.122.0 94.44.123.0 77.46.118.2 73.81.114.1 229.44.123.0 233.46.122.0 307.46.118.3 344.44.123.0 349.44.123.0 360.44.123.0
 37 97.16.119.7 98.16.125.1 112.16.119.5 140.16.119.0 320.16.119.4
 71 99.34.123.2 100.1.126.0 190.78.114.1 229.1.126.0
-43 100.21.104.1 221.21.104.3 254.21.107.0
+43 100.21.104.1 221.21.104.3 254.21.107.0 345.21.86.6
 76 101.13.125.1 102.13.126.0 93.27.119.1 14.14.107.1 81.27.118.2 224.13.126.0 307.13.125.0
 108 101.41.123.1 105.41.123.2 128.19.121.1 86.41.123.2
 132 102.19.124.1 126.43.117.1 94.17.114.0 114.35.123.0 241.33.120.1 305.33.119.2
-55 104.41.119.3 110.41.122.0 181.31.113.4 139.32.124.1 63.47.112.0 143.32.124.1 464.31.116.0
+55 104.41.119.3 110.41.122.0 181.31.113.4 139.32.124.1 63.47.112.0 143.32.124.1 481.31.116.0
 73 111.46.123.3 112.46.125.1 138.46.123.1
 74 113.42.125.1 114.42.125.1 137.23.122.0
 36 113.26.122.2 123.26.122.4 133.26.122.3 140.26.122.3 26.26.123.3 74.23.120.0 137.23.120.1 224.26.122.3
-26 114.35.120.1 118.35.119.2 134.35.119.0 140.26.123.2 246.35.119.0 297.35.120.0 417.35.119.0
+26 114.35.120.1 118.35.119.2 134.35.119.0 140.26.123.2 246.35.119.0 297.35.120.0 343.35.119.2 434.35.119.0
 63 117.48.126.0 118.48.126.0 236.48.126.0
-116 118.0.115.2 16.76.111.0 134.0.116.1 241.76.109.1 363.76.109.2
-16 118.48.123.0 134.48.122.1 15.9.107.1 14.9.113.3 168.9.120.0 24.9.119.0 109.9.115.6 236.33.109.1 237.33.109.1 299.33.109.0 318.48.122.1 320.33.110.0 462.48.122.1
-46 120.49.116.1 245.20.114.1 296.43.110.2 304.43.109.3 306.20.115.0 317.43.106.2 337.43.104.2 345.43.110.1 483.20.114.1 495.20.114.0
-14 124.0.124.0 146.2.117.0 79.35.111.0 77.10.112.0
+116 118.0.115.2 16.76.111.0 134.0.116.1 241.76.109.1 380.76.109.2
+16 118.48.123.0 134.48.122.1 15.9.107.1 14.9.113.3 168.9.120.0 24.9.119.0 109.9.115.6 236.33.109.1 237.33.109.1 299.33.109.0 318.48.122.1 320.33.110.0 343.33.110.0 479.48.122.1
+46 120.49.116.1 245.20.114.1 296.43.110.2 304.43.109.3 306.20.115.0 317.43.106.2 337.43.105.0 344.43.108.2 354.43.104.2 362.43.110.1 500.20.114.1 512.20.114.0
+14 124.0.124.0 146.2.117.0 79.35.111.0 77.10.112.0 350.0.122.3
 82 125.13.119.3 126.36.125.1 310.36.125.1
-126 125.39.123.0 94.23.120.0 121.23.120.0 345.39.121.1
+126 125.39.123.0 94.23.120.0 121.23.120.0 342.39.121.2 362.39.121.1
 69 129.14.126.0 130.38.121.2 106.38.121.3 317.14.125.0
-58 132.34.106.1 168.34.104.3 218.34.105.1 223.34.99.8 224.34.105.2 230.34.99.2 234.34.99.2 235.34.99.3 287.34.102.3 299.34.101.3 309.34.103.1 463.34.105.2
-127 132.43.118.0 126.43.118.0 115.10.116.1 224.43.121.0 240.43.119.0 253.43.119.1 437.43.121.0 456.43.118.1
-24 134.0.120.1 155.0.120.0 13.0.121.0 249.0.120.1 329.0.120.1 443.0.120.1
-155 142.52.106.4 92.49.123.0 109.77.113.0 265.52.106.5 438.77.113.2 460.49.121.1 462.52.110.2 487.77.116.1 500.77.113.1
-145 144.53.111.10 193.53.112.9 413.53.119.1 439.53.108.2 444.53.124.2 448.53.125.1 466.53.111.3 469.53.111.10
-166 148.54.120.1 160.54.110.1 117.20.112.1 114.54.105.0 133.20.112.1 68.20.112.1 8.54.101.2 212.20.112.1 459.54.101.2 461.54.105.6 471.54.101.1
+58 132.34.106.1 168.34.104.3 218.34.105.1 223.34.99.8 224.34.105.2 230.34.99.2 234.34.99.2 235.34.99.3 287.34.102.3 299.34.101.3 309.34.103.1 347.34.105.2 480.34.105.2
+127 132.43.118.0 126.43.118.0 115.10.116.1 224.43.121.0 240.43.119.0 253.43.119.1 344.43.118.3 454.43.121.0 473.43.118.1
+24 134.0.120.1 155.0.120.0 13.0.121.0 249.0.120.1 329.0.120.1 460.0.120.1
+155 142.52.106.4 92.49.123.0 109.77.113.0 265.52.106.5 455.77.113.2 477.49.121.1 479.52.110.2 504.77.116.1 517.77.113.1
+145 144.53.111.10 193.53.112.9 336.53.126.0 430.53.119.1 456.53.108.2 461.53.124.2 465.53.125.1 483.53.111.3 486.53.111.10
+166 148.54.120.1 160.54.110.1 117.20.112.1 114.54.105.0 133.20.112.1 68.20.112.1 8.54.101.2 212.20.112.1 348.54.102.5 476.54.101.2 478.54.105.6 488.54.101.1
 7 150.55.122.3 171.55.122.0 189.55.123.2
-149 151.56.122.1 67.56.115.1 445.56.116.1 448.56.124.0 480.56.114.7
+149 151.56.122.1 67.56.115.1 462.56.116.1 465.56.124.0 497.56.114.7
 10 152.6.107.7 11.69.101.2
 54 153.57.118.1 206.86.124.0 279.86.124.2
 151 153.58.120.1
 157 155.59.99.2 89.59.116.2 251.59.99.3
-141 171.60.116.2 186.60.116.3 7.60.116.1 437.8.126.0 468.8.125.0 500.8.121.3
-158 173.61.105.9 183.61.106.19 290.61.105.3 314.61.113.3 341.61.105.8 504.61.117.1
+141 171.60.116.2 186.60.116.3 7.60.116.1 454.8.126.0 485.8.125.0 517.8.121.3
+158 173.61.105.9 183.61.106.19 290.61.105.3 314.61.113.3 358.61.105.8 521.61.117.1
 195 180.47.124.1 196.68.117.0 102.47.118.0
 154 181.62.122.0
-161 182.63.117.2 133.44.120.1 148.73.113.3 113.44.120.1 67.44.120.1 206.87.124.2 250.44.122.0 317.44.122.0 383.44.122.0
-172 182.63.120.1 140.52.115.0 502.63.120.0
+161 182.63.117.2 133.44.120.1 148.73.113.3 113.44.120.1 67.44.120.1 206.87.124.2 250.44.122.0 317.44.122.0 344.44.122.0 400.44.122.0
+172 182.63.120.1 140.52.115.0 519.63.120.0
 164 187.64.116.3 120.64.118.5 186.79.114.0
-56 187.65.121.1 191.66.118.1 500.66.118.2
-193 191.30.122.1 447.30.125.1 490.30.122.1
-142 192.67.116.2 467.67.121.5
-197 163.69.117.1 169.69.112.4 90.12.110.0 76.42.121.0 166.69.116.2 158.61.103.1 17.69.112.1 150.42.121.0 124.69.112.0 280.12.105.3 281.12.105.4 290.61.104.0 341.61.103.1 344.12.110.0 416.12.105.5 437.69.112.2 447.69.117.1 450.136.101.1 462.69.114.1 467.69.116.0 470.136.101.1
+56 187.65.121.1 191.66.118.1 517.66.118.2
+193 191.30.122.1 464.30.125.1 507.30.122.1
+142 192.67.116.2 484.67.121.5
+197 163.69.117.1 169.69.112.4 90.12.110.0 76.42.121.0 166.69.116.2 158.61.103.1 17.69.112.1 150.42.121.0 124.69.112.0 280.12.105.3 281.12.105.4 290.61.104.0 335.42.121.0 358.61.103.1 361.12.110.0 433.12.105.5 454.69.112.2 464.69.117.1 467.136.101.1 479.69.114.1 484.69.116.0 487.136.101.1
 111 98.38.116.1 186.38.115.0
 112 98.16.120.1 140.16.119.0
 143 93.70.118.0
-84 146.2.118.0 282.97.123.1 467.97.119.1 490.159.110.0
+84 146.2.118.0 282.97.123.1 484.97.119.1 507.160.110.0
 134 155.0.120.0 13.0.121.0 118.48.123.2
 123 133.26.122.3 113.26.123.1
-19 14.9.102.2 70.68.106.0 16.9.104.0 25.9.104.0 77.10.110.0 134.68.107.1 303.108.112.2 418.68.105.2
+19 14.9.102.2 70.68.106.0 16.9.104.0 25.9.104.0 77.10.110.0 134.68.107.1 303.108.112.2 435.68.105.2
 90 130.35.124.1
 64 135.17.125.0
-47 26.25.122.0 202.25.107.4 228.25.107.7 247.25.112.5 254.25.124.1 305.25.114.4 344.25.119.6
-196 119.68.118.2 70.74.121.0 454.74.124.2
+47 26.25.122.0 202.25.107.4 228.25.107.7 247.25.112.5 254.25.124.1 305.25.114.4 361.25.119.6
+196 119.68.118.2 70.74.121.0 471.74.124.2
 98 119.68.122.1 168.58.111.1 161.73.106.4 163.73.106.0
 94 102.33.122.0
-104 102.33.123.0 140.35.116.0 92.33.124.1 63.33.117.1 112.35.116.0 110.41.122.0 236.33.117.0
+104 102.33.123.0 140.35.116.0 92.33.124.1 63.33.117.1 112.35.116.0 110.41.122.0 236.33.117.0 343.33.117.0
 11 7.4.118.0
 110 140.35.117.0 112.35.117.0
 153 192.72.112.0
 89 115.43.125.0 95.43.125.0
-163 68.69.119.0 25.69.125.1 122.69.119.0 205.69.124.0 251.69.123.0 254.69.126.0 447.69.119.3 487.69.121.0
+163 68.69.119.0 25.69.125.1 122.69.119.0 205.69.124.0 251.69.123.0 254.69.126.0 464.69.119.3 504.69.121.0
 95 111.42.122.0
-190 24.15.125.1 377.15.126.0
-165 56.75.116.1 443.75.118.1 460.75.116.3
+190 24.15.125.1 394.15.126.0
+165 56.75.116.1 460.75.118.1 477.75.116.3
 105 101.41.123.1
 125 8.2.113.0
-169 17.69.111.0 124.69.111.0 234.52.124.0 334.94.117.3 467.94.117.1
-173 183.61.109.5 290.100.124.2 341.100.123.2
-8 175.80.110.1 281.58.122.0 445.55.120.1 499.80.110.0
+169 17.69.111.0 124.69.111.0 234.52.124.0 351.94.117.3 484.94.117.1
+173 183.61.109.5 290.100.124.2 358.100.123.2
+8 175.80.110.1 281.58.122.0 462.55.120.1 516.80.110.0
 107 131.18.124.1
 115 143.32.123.0
-159 87.82.115.0
-198 48.67.80.2 46.20.96.4 47.20.101.4 66.20.102.3 138.20.106.2 94.20.107.1 418.67.80.2
+159 87.82.115.0 350.82.116.0
+198 48.67.80.2 46.20.96.4 47.20.101.4 66.20.102.3 138.20.106.2 94.20.107.1 435.67.80.2
 199 116.19.99.7 41.19.101.7 39.19.107.0
-200 4.42.100.0 116.0.107.1 161.0.112.0 118.0.113.2 229.42.99.1 248.42.102.0 250.0.114.1 278.42.99.2 291.42.95.3 311.0.107.2 404.42.101.0 449.42.95.2
-201 45.10.89.2 72.10.93.5 76.81.102.3 91.81.102.3 202.10.89.3 226.81.104.2 227.1.85.3 248.21.101.0 292.10.92.3 300.21.101.0 312.10.95.3 316.1.88.0 326.10.95.1 327.81.102.4 328.81.105.1 332.10.93.4 473.81.102.2
+200 4.42.100.0 116.0.107.1 161.0.112.0 118.0.113.2 229.42.99.1 248.42.102.0 250.0.114.1 278.42.99.2 291.42.95.3 311.0.107.2 337.0.110.4 421.42.101.0 466.42.95.2
+201 45.10.89.2 72.10.93.5 76.81.102.3 91.81.102.3 202.10.89.3 226.81.104.2 227.1.85.3 248.21.101.0 292.10.92.3 300.21.101.0 312.10.95.3 316.1.88.0 326.10.95.1 327.81.102.4 328.81.105.1 332.10.93.4 490.81.102.2
 202 21.20.119.2 145.2.97.0 329.41.113.4
-203 153.83.113.3 192.83.110.1 171.83.119.0 12.83.115.0 141.84.107.1 466.83.120.0
-204 191.63.112.3 172.85.103.1 476.63.108.3
-205 174.55.109.3 95.19.113.2 68.17.116.0 130.17.116.0 36.17.116.0 241.19.113.2 418.19.113.2 456.55.109.3 464.101.118.5 487.101.118.1
+203 153.83.113.3 192.83.110.1 171.83.119.0 12.83.115.0 141.84.107.1 483.83.120.0
+204 191.63.112.3 172.85.103.1 493.63.108.3
+205 174.55.109.3 95.19.113.2 68.17.116.0 130.17.116.0 36.17.116.0 241.19.113.2 435.19.113.2 473.55.109.3 481.101.118.5 504.101.118.1
 162 205.82.126.0
 206 53.31.107.0 55.85.108.1
-207 188.29.119.2 74.29.123.0 492.29.113.1
+207 188.29.119.2 74.29.123.0 509.29.113.1
 214 215.23.87.3 216.23.92.1
-230 222.34.96.2 223.34.99.2 234.34.99.2 235.34.99.2 97.16.116.2 104.16.114.1 110.16.114.1 140.16.118.0 232.16.108.5 242.16.111.2 245.16.103.1 293.16.116.2 300.16.112.3 344.16.118.0
-223 224.14.109.3 76.14.109.2 90.14.112.0 225.14.109.5 243.14.109.2 248.14.112.0 311.37.115.1 313.14.113.1 336.14.110.2
-216 237.38.106.1 46.76.101.2
-236 237.33.109.3 73.81.114.2 77.81.113.3 87.81.116.0 121.81.115.1 129.81.113.2 231.81.116.0 299.81.115.0
-240 241.19.102.3 47.26.106.0 80.26.106.4 115.26.106.4 186.26.108.2 245.26.107.3 446.26.107.2
-331 200.0.88.2 297.25.94.1 424.9.79.2
-330 311.9.93.3 19.9.93.3 2.0.79.3 18.0.81.1 316.20.87.0 331.0.82.0 363.20.87.3 441.20.87.2
+230 222.34.96.2 223.34.99.2 234.34.99.2 235.34.99.2 97.16.116.2 104.16.114.1 110.16.114.1 140.16.118.0 232.16.108.5 242.16.111.2 245.16.103.1 293.16.116.2 300.16.112.3 361.16.118.0
+223 224.14.109.3 76.14.109.2 90.14.112.0 225.14.109.5 243.14.109.2 248.14.112.0 311.37.115.1 313.14.113.1 338.37.115.1 353.14.110.2
+216 237.38.106.1 46.76.101.2 337.76.103.1 346.76.104.1
+236 237.33.109.3 73.81.114.2 77.81.113.3 87.81.116.0 121.81.115.1 129.81.113.2 231.81.116.0 299.81.115.0 342.81.116.0
+240 241.19.102.3 47.26.106.0 80.26.106.4 115.26.106.4 186.26.108.2 245.26.107.3 335.26.106.4 463.26.107.2
+331 200.0.88.2 297.25.94.1 441.9.79.2
+330 311.9.93.3 19.9.93.3 2.0.79.3 18.0.81.1 316.20.87.0 331.0.82.0 380.20.87.3 458.20.87.2
 332 72.10.93.4 76.3.100.0 142.3.98.1 230.103.90.1 275.103.92.0 283.3.98.2 300.3.98.2
 319 298.43.86.6 199.46.94.1 218.41.96.0 316.41.98.2
-312 110.38.109.4 415.10.99.0
+312 110.38.109.4 346.10.100.0 432.10.99.0
 303 232.13.95.7 272.13.100.0 321.13.102.0
-297 295.25.96.1 15.96.102.0 146.96.102.0 211.37.111.1 232.13.98.1 272.13.98.1 303.13.98.1 499.96.106.0
-295 231.25.101.2 11.42.112.0 228.51.116.1 254.51.116.1 333.37.104.1 363.51.116.0
-293 66.21.112.2 72.36.100.4 250.36.104.0 302.36.102.0 415.36.100.1
-299 223.34.102.2 309.17.105.3 224.34.102.2 104.17.105.3 216.17.108.0 237.17.108.0 250.17.105.0 322.17.107.1 345.17.107.1 410.17.107.1
-327 76.81.102.3 328.81.105.1 300.34.108.1 246.34.112.0 229.35.107.0 295.35.107.0
-316 75.88.102.1 11.43.113.1 383.43.114.0
-294 32.11.107.0 37.47.108.3 63.47.110.1 149.18.105.0 251.18.103.2 319.18.104.0 363.18.101.2 455.18.100.2 488.18.105.0
+297 295.25.96.1 15.96.102.0 146.96.102.0 211.37.111.1 232.13.98.1 272.13.98.1 303.13.98.1 334.13.98.1 342.96.104.3 516.96.106.0
+295 231.25.101.2 11.42.112.0 228.51.116.1 254.51.116.1 333.37.104.1 339.51.116.1 343.37.104.1 380.51.116.0
+293 66.21.112.2 72.36.100.4 250.36.104.0 302.36.102.0 432.36.100.1
+299 223.34.102.2 309.17.105.3 224.34.102.2 104.17.105.3 216.17.108.0 237.17.108.0 250.17.105.0 322.17.107.1 362.17.107.1 427.17.107.1
+327 76.81.102.3 328.81.105.1 300.34.108.1 246.34.112.0 229.35.107.0 295.35.107.0 339.35.107.0
+316 75.88.102.1 11.43.113.1 338.43.113.1 400.43.114.0
+294 32.11.107.0 37.47.108.3 63.47.110.1 149.18.105.0 251.18.103.2 319.18.104.0 334.18.105.0 335.18.100.5 380.18.101.2 472.18.100.2 505.18.105.0
 313 241.19.106.2 323.19.106.6 38.19.109.3 127.19.110.2 225.14.113.1 319.38.101.0
-328 76.46.116.1 73.1.113.0 483.1.113.0
-304 307.13.114.3 216.38.106.1 237.38.106.1 493.38.108.0
+328 76.46.116.1 73.1.113.0 344.1.113.0 500.1.113.0
+304 307.13.114.3 216.38.106.1 237.38.106.1 510.38.108.0
 310 125.76.106.1 293.76.106.2
-320 97.16.119.4 128.51.124.1 236.51.125.0 243.51.124.1
-400 1.8.70.0 43.8.67.1 213.140.71.0 256.8.60.5 266.8.63.2 403.140.71.0
-350 2.89.75.0 157.34.96.2 199.46.94.1 222.34.96.2 230.34.96.2 231.34.97.1 319.46.94.1
-422 2.33.78.0
-256 3.90.73.1 229.90.72.2 244.21.84.0 257.21.79.11 301.21.75.2 373.21.75.8
-406 3.91.77.0 200.91.74.6 285.91.80.0 449.91.80.0
+320 97.16.119.4 128.51.124.1 236.51.125.0 243.51.124.1 347.51.125.0
+417 1.8.70.0 43.8.67.1 213.140.71.0 256.8.60.5 266.8.63.2 420.140.71.0
+367 2.89.75.0 157.34.96.2 199.46.94.1 222.34.96.2 230.34.96.2 231.34.97.1 319.46.94.1 346.89.79.0
+439 2.33.78.0
+256 3.90.73.1 229.90.72.2 244.21.84.0 257.21.79.11 301.21.75.2 390.21.75.8
+423 3.91.77.0 200.91.74.6 285.91.80.0 466.91.80.0
 255 3.69.80.1 10.69.83.1 48.69.79.0 197.137.90.2 229.69.82.1 261.69.83.2
 258 3.6.83.4 241.6.88.6
-358 3.92.88.1 503.22.91.2
-266 5.8.102.1 9.8.107.2 151.8.98.1 267.8.81.2 268.8.90.10 413.8.82.0 414.8.82.17
-268 5.4.105.0 13.4.114.1 60.4.105.0 76.4.115.0 83.4.110.3 151.58.116.2
-215 6.88.104.0 73.81.111.1 299.21.97.2 328.81.109.1 337.81.107.3 216.21.97.1 239.21.100.0 253.88.105.0 317.81.109.2 327.21.94.2 412.88.104.1
-279 7.93.112.1 141.93.112.3 171.93.114.1 186.93.115.0 203.84.107.1 439.93.117.0 466.84.110.0 486.140.106.0 489.140.106.0
-212 8.58.98.2 21.1.101.3 202.1.101.2 253.58.95.5 303.1.103.1 328.58.95.5 379.58.95.5 438.145.107.3 500.58.95.2
-379 8.58.104.2 207.58.101.2 328.58.101.2 500.58.101.5
-457 8.55.117.0 377.121.121.0 448.157.115.0 458.157.115.0
-413 9.83.93.5 12.83.95.1 184.130.121.0 267.83.93.3 414.152.112.5
-418 9.94.99.0 39.94.94.2 47.94.99.1 223.94.96.1 438.94.96.0
-272 9.5.105.1 71.109.102.2 172.5.116.0 273.109.101.3 283.5.115.1 327.5.113.3 455.5.105.2
-261 10.95.86.4 11.69.101.3 160.69.106.0 169.69.102.8 187.69.104.1 334.69.110.0 459.69.104.6 470.69.105.1
+375 3.92.88.1 520.22.91.2
+266 5.8.102.1 9.8.107.2 151.8.98.1 267.8.81.2 268.8.90.10 430.8.82.0 431.8.82.17
+268 5.4.105.0 13.4.114.1 60.4.105.0 76.4.115.0 83.4.110.3 151.58.116.2 349.58.116.2
+215 6.88.104.0 73.81.111.1 299.21.97.2 328.81.109.1 354.81.107.3 216.21.97.1 239.21.100.0 253.88.105.0 317.81.109.2 327.21.94.2 336.81.111.1 338.88.104.0 339.21.94.6 345.21.94.0 429.88.104.1
+279 7.93.112.1 141.93.112.3 171.93.114.1 186.93.115.0 203.84.107.1 456.93.117.0 483.84.110.0 503.140.106.0 506.140.106.0
+212 8.58.98.2 21.1.101.3 202.1.101.2 253.58.95.5 303.1.103.1 328.58.95.5 339.1.101.3 340.1.101.3 396.58.95.5 455.145.107.3 517.58.95.2
+396 8.58.104.2 207.58.101.2 328.58.101.2 517.58.101.5
+474 8.55.117.0 394.121.121.0 465.158.115.0 475.158.115.0
+430 9.83.93.5 12.83.95.1 184.130.121.0 267.83.93.3 431.153.112.5
+435 9.94.99.0 39.94.94.2 47.94.99.1 223.94.96.1 340.94.94.1 455.94.96.0
+272 9.5.105.1 71.109.102.2 172.5.116.0 273.109.101.3 283.5.115.1 327.5.113.3 472.5.105.2
+261 10.95.86.4 11.69.101.3 160.69.106.0 169.69.102.8 187.69.104.1 351.69.110.0 476.69.104.6 487.69.105.1
 234 11.42.109.2 71.42.107.3 221.42.108.0 225.42.103.1 235.42.103.4 296.42.106.3 303.42.105.2 306.42.107.4
-378 12.83.106.1 37.94.116.0 109.83.108.0 271.83.102.2 278.83.102.0 485.83.100.1 487.83.108.0 492.31.110.2
-270 12.7.108.2 151.7.111.2 251.144.85.0 271.145.122.1 329.145.123.1 436.7.111.1 437.7.99.1 473.145.89.8 486.7.108.5 499.145.124.0
-248 14.35.111.0 21.35.108.3 79.35.110.1 299.35.110.1 383.35.108.1 417.35.108.3
-285 15.96.95.6 146.66.105.10 186.66.106.1 194.96.100.0 252.96.95.4 284.96.97.3 449.96.98.0 499.96.99.2
+395 12.83.106.1 37.94.116.0 109.83.108.0 271.83.102.2 278.83.102.0 502.83.100.1 504.83.108.0 509.31.110.2
+270 12.7.108.2 151.7.111.2 251.144.85.0 271.145.122.1 329.145.123.1 453.7.111.1 454.7.99.1 490.145.89.8 503.7.108.5 516.145.124.0
+248 14.35.111.0 21.35.108.3 79.35.110.1 299.35.110.1 348.149.94.3 400.35.108.1 434.35.108.3
+285 15.96.95.6 146.66.105.10 186.66.106.1 194.96.100.0 252.96.95.4 284.96.97.3 466.96.98.0 516.96.99.2
 284 15.97.103.1 84.97.101.1 128.97.107.0 135.97.103.1 149.97.101.3
-359 18.0.91.1 19.0.91.1 22.0.91.0 218.0.91.1 331.0.91.0
+376 18.0.91.1 19.0.91.1 22.0.91.0 218.0.91.1 331.0.91.0
 311 18.1.100.0 91.1.100.0 231.1.99.0 248.1.99.1
-247 18.10.110.1 19.10.110.0 77.10.109.2 315.10.111.0
+247 18.10.110.1 19.10.110.0 77.10.109.2 315.10.111.0 345.10.110.1
 323 18.11.121.0 46.11.121.0
-239 20.19.97.1 39.19.98.0 40.19.95.2 72.18.99.0 243.19.95.2 287.19.97.0
-218 20.0.99.3 233.0.97.4 384.61.85.1
-226 21.13.107.0 123.13.107.3 218.33.93.1 248.13.107.0 249.13.107.3 303.13.108.2 383.13.110.0
-498 22.96.110.2
+239 20.19.97.1 39.19.98.0 40.19.95.2 72.18.99.0 243.19.95.2 287.19.97.0 345.19.95.3 346.19.95.3
+218 20.0.99.3 233.0.97.4 343.0.101.2 401.61.85.1
+226 21.13.107.0 123.13.107.3 218.33.93.1 248.13.107.0 249.13.107.3 303.13.108.2 400.13.110.0
+515 22.96.110.2 342.96.108.1
 322 23.17.115.0 94.17.115.0 248.17.115.0
-363 24.98.105.2 194.98.104.2 329.98.104.1
-383 25.91.101.2 76.91.99.0 112.91.91.0 283.91.95.2 344.91.96.2 345.122.112.1 416.91.95.3 445.122.111.0
-349 27.99.60.2 213.10.78.3 226.37.95.2 350.37.87.4 410.37.87.1
-399 27.70.63.2 217.70.65.3 301.70.67.0 359.70.71.0
-421 27.88.66.0 390.88.67.1 423.37.69.1
-260 28.100.82.3 29.100.82.0 58.100.78.0 158.100.85.1 410.100.81.0
-373 29.75.89.2 306.75.89.4 313.75.91.2
-368 31.30.75.1 212.13.94.0 214.13.94.3 232.13.94.3 270.30.84.0 303.13.94.3
-209 31.33.84.3 96.22.102.1 226.33.89.3 297.33.85.5 299.33.87.5 326.22.97.3 424.33.92.0
-417 32.101.103.0 100.101.106.1 115.101.103.2 196.101.106.0 308.101.104.1 320.101.106.1 476.101.104.3 483.101.103.2
-224 32.1.114.0 35.1.114.0 65.1.114.0 68.1.114.1 69.1.114.1 90.1.114.1 130.1.115.0 133.1.114.1 135.1.114.1 467.1.115.0
-242 33.21.114.2 36.21.117.2 66.21.114.0 123.21.114.4 133.21.119.0 243.21.115.4 293.21.114.0 322.21.117.2 345.21.114.1
-276 34.102.104.1 60.102.104.0 70.94.107.1 87.68.117.4 102.68.117.0 119.68.118.3 195.68.117.0 196.68.117.3 334.68.121.0 336.68.119.2 441.102.104.0
-251 37.35.112.3 78.35.112.3 79.35.112.3 112.35.112.3
-411 39.103.87.0 72.103.89.0 233.103.86.2 286.147.79.1 332.103.89.0 415.147.78.2
-369 40.65.86.1 156.103.93.3 210.64.68.1 211.103.75.1 224.103.93.1 229.65.80.1 303.103.75.0 370.64.68.4 407.65.80.12 415.65.84.2 497.65.82.10
-337 41.44.111.5 115.32.123.0 143.32.123.0 234.32.120.3 317.44.112.5 328.44.111.1 336.44.117.1 451.44.118.0
-395 42.3.60.0 43.3.69.1 263.3.66.0 375.3.72.2 376.3.74.1 421.20.76.0
-367 43.77.71.1 210.77.73.3 262.77.61.0 312.77.72.0 368.77.61.4 369.77.64.3 370.77.67.0 412.77.75.0 424.77.70.2
-347 44.81.61.4 348.23.57.0 351.81.67.2
-346 44.89.66.2 362.35.75.3 393.35.76.7 420.89.63.6
-407 46.65.93.1 111.65.107.1 194.65.101.2 252.65.101.0 277.65.108.0 444.65.106.1 497.65.92.6
-491 47.104.95.0 49.104.95.0
-259 48.77.77.0 71.68.91.1 197.68.96.0 198.77.77.2 213.139.69.1 264.68.87.2 281.134.99.3 372.68.94.2 414.67.72.3 418.68.92.1 442.77.83.0 467.134.102.0
-403 48.37.84.0 198.37.84.1 291.37.85.0 358.37.83.0
-353 48.26.85.0 219.26.76.1 316.26.85.0 354.26.68.15 432.26.78.1
-354 48.26.86.3 198.26.86.3 316.26.90.1
-321 48.14.90.3 198.14.90.0 228.16.97.3 404.16.96.0
-238 49.17.101.1 410.38.105.0 244.17.97.5 291.38.104.1 300.99.96.0 308.99.96.0 313.17.97.3 504.99.96.0
-314 49.17.103.1 199.27.98.0 244.17.103.0 283.58.89.3 315.27.97.0 328.58.94.0 335.125.106.0 374.125.82.3 378.58.89.4 410.17.103.1 453.125.106.0 500.58.91.3
-244 49.27.109.0 88.101.112.2 96.22.104.1 138.27.109.0 168.101.117.0 308.22.106.0 464.101.113.1
-503 50.57.113.0
-262 52.59.83.4 155.59.94.4 157.59.81.8 207.59.90.1 263.59.79.9 264.59.79.7 351.57.72.0 377.59.86.1 398.57.65.7 455.59.91.0
-263 52.105.89.6 155.105.102.1 180.105.117.1 193.105.93.5 377.105.92.6
-269 52.12.96.2 168.12.99.1 194.134.107.3 230.21.102.0 281.12.91.3 300.21.102.1 415.12.91.4
-377 54.106.107.2 56.106.105.0 207.106.104.5 460.106.110.1
-274 54.86.117.0 454.86.120.1 479.86.107.4 500.86.112.0
-282 55.85.108.3 63.47.112.0 181.85.110.1 206.85.108.1 485.85.108.3 487.106.120.0 489.47.112.2
-490 56.107.115.0
-371 59.47.92.1 96.47.96.3 282.47.101.1 294.47.89.4 323.47.91.2 372.47.89.4 378.47.94.0 476.47.101.1
-232 59.26.119.1 63.26.119.2 80.26.114.5 86.26.118.2 105.26.114.5 108.26.114.3 117.26.115.6 140.26.120.0 215.26.114.2 229.26.120.0 241.26.116.1 248.26.116.1 459.26.117.1
-374 60.6.103.0 125.6.103.2 310.110.99.2 440.6.103.2 458.110.102.0
+380 24.98.105.2 194.98.104.2 329.98.104.1
+400 25.91.101.2 76.91.99.0 112.91.91.0 283.91.95.2 361.91.96.2 362.122.112.1 433.91.95.3 462.122.111.0
+366 27.99.60.2 213.10.78.3 226.37.95.2 367.37.87.4 427.37.87.1
+416 27.70.63.2 217.70.65.3 301.70.67.0 376.70.71.0
+438 27.88.66.0 407.88.67.1 440.37.69.1
+260 28.100.82.3 29.100.82.0 58.100.78.0 158.100.85.1 427.100.81.0
+390 29.75.89.2 306.75.89.4 313.75.91.2
+385 31.30.75.1 212.13.94.0 214.13.94.3 232.13.94.3 270.30.84.0 303.13.94.3 334.13.96.1
+209 31.33.84.3 96.22.102.1 226.33.89.3 297.33.85.5 299.33.87.5 326.22.97.3 345.22.102.1 441.33.92.0
+434 32.101.103.0 100.101.106.1 115.101.103.2 196.101.106.0 308.101.104.1 320.101.106.1 493.101.104.3 500.101.103.2
+224 32.1.114.0 35.1.114.0 65.1.114.0 68.1.114.1 69.1.114.1 90.1.114.1 130.1.115.0 133.1.114.1 135.1.114.1 344.1.114.1 484.1.115.0
+242 33.21.114.2 36.21.117.2 66.21.114.0 123.21.114.4 133.21.119.0 243.21.115.4 293.21.114.0 322.21.117.2 337.21.115.1 362.21.114.1
+276 34.102.104.1 60.102.104.0 70.94.107.1 87.68.117.4 102.68.117.0 119.68.118.3 195.68.117.0 196.68.117.3 351.68.121.0 353.68.119.2 458.102.104.0
+251 37.35.112.3 78.35.112.3 79.35.112.3 112.35.112.3 348.35.112.3
+428 39.103.87.0 72.103.89.0 233.103.86.2 286.147.79.1 332.103.89.0 432.147.78.2
+386 40.65.86.1 156.103.93.3 210.64.68.1 211.103.75.1 224.103.93.1 229.65.80.1 303.103.75.0 334.65.89.0 387.64.68.4 424.65.80.12 432.65.84.2 514.65.82.10
+354 41.44.111.5 115.32.123.0 143.32.123.0 234.32.120.3 317.44.112.5 328.44.111.1 337.44.119.0 353.44.117.1 468.44.118.0
+412 42.3.60.0 43.3.69.1 263.3.66.0 392.3.72.2 393.3.74.1 438.20.76.0
+384 43.77.71.1 210.77.73.3 262.77.61.0 312.77.72.0 385.77.61.4 386.77.64.3 387.77.67.0 429.77.75.0 441.77.70.2
+364 44.81.61.4 365.23.57.0 368.81.67.2
+363 44.89.66.2 379.35.75.3 410.35.76.7 437.89.63.6
+424 46.65.93.1 111.65.107.1 194.65.101.2 252.65.101.0 277.65.108.0 461.65.106.1 514.65.92.6
+508 47.104.95.0 49.104.95.0
+259 48.77.77.0 71.68.91.1 197.68.96.0 198.77.77.2 213.139.69.1 264.68.87.2 281.134.99.3 389.68.94.2 431.67.72.3 435.68.92.1 459.77.83.0 484.134.102.0
+420 48.37.84.0 198.37.84.1 291.37.85.0 375.37.83.0
+370 48.26.85.0 219.26.76.1 316.26.85.0 371.26.68.15 449.26.78.1
+371 48.26.86.3 198.26.86.3 316.26.90.1
+321 48.14.90.3 198.14.90.0 228.16.97.3 421.16.96.0
+238 49.17.101.1 427.38.105.0 244.17.97.5 291.38.104.1 300.99.96.0 308.99.96.0 313.17.97.3 521.99.96.0
+314 49.17.103.1 199.27.98.0 244.17.103.0 283.58.89.3 315.27.97.0 328.58.94.0 352.125.106.0 391.125.82.3 395.58.89.4 427.17.103.1 470.125.106.0 517.58.91.3
+244 49.27.109.0 88.101.112.2 96.22.104.1 138.27.109.0 168.101.117.0 308.22.106.0 345.22.104.2 481.101.113.1
+520 50.57.113.0 334.22.94.0
+262 52.59.83.4 155.59.94.4 157.59.81.8 207.59.90.1 263.59.79.9 264.59.79.7 368.57.72.0 394.59.86.1 415.57.65.7 472.59.91.0
+263 52.105.89.6 155.105.102.1 180.105.117.1 193.105.93.5 394.105.92.6
+269 52.12.96.2 168.12.99.1 194.134.107.3 230.21.102.0 281.12.91.3 300.21.102.1 334.12.90.0 432.12.91.4
+394 54.106.107.2 56.106.105.0 207.106.104.5 477.106.110.1
+274 54.86.117.0 471.86.120.1 496.86.107.4 517.86.112.0
+282 55.85.108.3 63.47.112.0 181.85.110.1 206.85.108.1 502.85.108.3 504.106.120.0 506.47.112.2
+507 56.107.115.0
+388 59.47.92.1 96.47.96.3 282.47.101.1 294.47.89.4 323.47.91.2 389.47.89.4 395.47.94.0 493.47.101.1
+232 59.26.119.1 63.26.119.2 80.26.114.5 86.26.118.2 105.26.114.5 108.26.114.3 117.26.115.6 140.26.120.0 215.26.114.2 229.26.120.0 241.26.116.1 248.26.116.1 476.26.117.1
+391 60.6.103.0 125.6.103.2 310.110.99.2 457.6.103.2 475.110.102.0
 245 63.26.113.0 80.26.111.2 186.26.111.2 309.26.111.2
-489 63.108.115.0 303.108.115.0
-283 67.5.119.0 106.5.120.0 140.5.121.0 172.5.117.2 310.5.120.0 435.15.106.1 444.15.105.0 455.5.120.0
-211 68.103.106.4 133.103.106.4 166.43.96.2 215.35.102.1 298.43.93.2 316.35.104.0 337.43.97.1 412.35.100.3 487.103.105.2 500.35.100.0
-273 71.109.111.1 187.109.108.0 206.109.110.0 446.109.122.0 470.109.107.1 502.109.105.2
-306 71.20.116.2 235.20.116.2 456.93.101.4 482.112.98.2 483.20.116.0
+506 63.108.115.0 303.108.115.0
+283 67.5.119.0 106.5.120.0 140.5.121.0 172.5.117.2 310.5.120.0 452.15.106.1 461.15.105.0 472.5.120.0
+211 68.103.106.4 133.103.106.4 166.43.96.2 215.35.102.1 298.43.93.2 316.35.104.0 334.35.100.4 343.43.97.1 354.43.97.1 429.35.100.3 504.103.105.2 517.35.100.0
+273 71.109.111.1 187.109.108.0 206.109.110.0 463.109.122.0 487.109.107.1 519.109.105.2
+306 71.20.116.2 235.20.116.2 473.93.101.4 499.112.98.2 500.20.116.0
 329 71.1.119.0 150.1.119.0 317.1.119.0
-281 73.110.110.0 189.7.115.1 340.7.115.1 452.110.110.3
-225 73.39.117.3 77.39.117.0 138.39.117.3 231.39.117.2
-243 75.88.102.1 316.88.102.1 488.87.104.0
-217 76.76.97.0 216.76.99.0 301.101.74.0 312.10.104.1 347.19.79.1 434.101.74.1
-220 76.76.112.2 110.51.104.4 128.76.112.3 221.51.97.3 222.51.99.9 298.51.104.6 305.51.97.13 309.23.116.0 312.51.101.2
+281 73.110.110.0 189.7.115.1 357.7.115.1 469.110.110.3
+225 73.39.117.3 77.39.117.0 138.39.117.3 231.39.117.2 342.39.117.3
+243 75.88.102.1 316.88.102.1 338.88.102.1 505.87.104.0
+217 76.76.97.0 216.76.99.0 301.101.74.0 312.10.104.1 346.10.101.2 364.19.79.1 451.101.74.1
+220 76.76.112.2 110.51.104.4 128.76.112.3 221.51.97.3 222.51.99.9 298.51.104.6 305.51.97.13 309.23.116.0 312.51.101.2 347.76.112.3
 253 76.46.116.1 202.46.112.0 251.46.116.1 328.46.114.3
-494 78.50.109.2 105.50.110.1 163.50.109.2
-237 78.35.116.2 104.35.116.0 110.35.116.2 111.14.119.1 112.35.116.1 128.14.119.1 140.35.116.1 221.14.119.1 345.35.116.2
-249 82.13.118.1 123.13.111.2 125.13.118.1 198.13.113.1 243.13.112.2 303.13.111.0 304.13.113.6 307.13.111.6 310.13.114.4 443.13.113.4
-415 84.49.105.3 147.49.110.1 281.12.103.1 502.12.102.2
-449 84.97.112.3 153.122.117.0 445.122.109.1
-291 85.37.108.1 247.43.101.2 404.43.102.1
-252 85.91.110.2 90.37.113.0 100.42.117.2 135.37.113.0 222.37.114.0 224.37.113.0 229.42.119.0 242.42.120.0 250.42.120.0 343.42.117.3 475.91.109.3
+511 78.50.109.2 105.50.110.1 163.50.109.2
+237 78.35.116.2 104.35.116.0 110.35.116.2 111.14.119.1 112.35.116.1 128.14.119.1 140.35.116.1 221.14.119.1 343.35.118.0 346.14.119.1 348.35.116.2 362.35.116.2
+249 82.13.118.1 123.13.111.2 125.13.118.1 198.13.113.1 243.13.112.2 303.13.111.0 304.13.113.6 307.13.111.6 310.13.114.4 336.13.113.4 460.13.113.4
+432 84.49.105.3 147.49.110.1 281.12.103.1 519.12.102.2
+466 84.97.112.3 153.122.117.0 335.122.99.0 462.122.109.1
+291 85.37.108.1 247.43.101.2 337.37.106.3 343.37.106.3 421.43.102.1
+252 85.91.110.2 90.37.113.0 100.42.117.2 135.37.113.0 222.37.114.0 224.37.113.0 229.42.119.0 242.42.120.0 250.42.120.0 337.42.117.1 339.42.119.1 360.42.117.3 492.91.109.3
 277 86.111.117.0 134.119.104.2 195.136.109.4 196.111.116.0
-334 87.68.122.0 98.68.122.2 119.68.122.1 462.68.125.1
-265 92.52.116.6 140.52.115.0 172.52.115.0 496.52.116.0
-287 93.70.114.4 143.70.111.11 336.70.114.2 446.70.111.2
-233 96.33.111.0 111.33.113.0 126.43.117.0 132.43.115.2 234.33.112.2 236.44.102.6 237.33.111.3 320.33.111.3 485.44.106.1
-501 98.50.97.2 110.50.100.2 118.67.110.2 163.50.103.1 477.50.97.3 494.50.97.9
-380 98.56.100.0 166.56.90.5 246.56.86.6 344.56.91.1 494.56.69.0
-246 98.38.116.1 111.38.114.3 129.46.109.2 186.38.115.0 312.38.114.2 320.38.116.1 344.38.114.3
-463 100.101.108.0 140.101.110.0 170.21.99.0 196.101.109.2 308.113.98.0 417.113.95.3 483.113.95.3 504.113.95.0
-482 101.112.105.0 275.112.101.4 436.112.101.4 456.113.106.2 460.113.109.0 496.112.101.1
-275 101.112.106.0 436.112.106.4 453.21.114.3 493.21.114.5 496.112.106.3
-484 101.113.113.5 170.127.110.0
-309 104.17.109.1 322.17.109.1 345.17.109.0
-451 107.40.112.1 125.40.114.0
-278 108.110.103.3 147.110.103.3 189.110.114.0 232.22.107.0 374.77.109.2 300.22.107.0 485.110.103.2
-305 108.51.112.1 221.51.113.0 254.51.111.2 298.51.111.0 311.51.111.1 363.51.113.0
-487 109.64.109.2 437.64.109.2 462.64.109.0
-476 109.114.112.0
+351 87.68.122.0 98.68.122.2 119.68.122.1 479.68.125.1
+265 92.52.116.6 140.52.115.0 172.52.115.0 513.52.116.0
+287 93.70.114.4 143.70.111.11 353.70.114.2 463.70.111.2
+233 96.33.111.0 111.33.113.0 126.43.117.0 132.43.115.2 234.33.112.2 236.44.102.6 237.33.111.3 320.33.111.3 343.33.111.3 502.44.106.1
+518 98.50.97.2 110.50.100.2 118.67.110.2 163.50.103.1 340.50.97.1 494.50.97.3 511.50.97.9
+397 98.56.100.0 166.56.90.5 246.56.86.6 361.56.91.1 511.56.69.0
+246 98.38.116.1 111.38.114.3 129.46.109.2 186.38.115.0 312.38.114.2 320.38.116.1 361.38.114.3
+480 100.101.108.0 140.101.110.0 170.21.99.0 196.101.109.2 308.113.98.0 434.113.95.3 500.113.95.3 521.113.95.0
+499 101.112.105.0 275.112.101.4 453.112.101.4 473.113.106.2 477.113.109.0 513.112.101.1
+275 101.112.106.0 453.112.106.4 470.21.114.3 510.21.114.5 513.112.106.3
+501 101.113.113.5 170.127.110.0
+309 104.17.109.1 322.17.109.1 362.17.109.0
+468 107.40.112.1 125.40.114.0
+278 108.110.103.3 147.110.103.3 189.110.114.0 232.22.107.0 391.77.109.2 300.22.107.0 340.22.107.0 345.22.107.0 502.110.103.2
+305 108.51.112.1 221.51.113.0 254.51.111.2 298.51.111.0 311.51.111.1 380.51.113.0
+504 109.64.109.2 454.64.109.2 479.64.109.0
+493 109.114.112.0
 222 110.38.109.4 310.38.109.4 312.38.109.4
-382 112.91.90.0 261.91.81.1 285.91.81.5 303.91.84.2 383.91.87.3 449.91.81.9
-458 112.115.109.2
-241 112.0.118.0 118.0.118.0 239.1.111.1 291.1.111.1
-461 114.54.112.3 284.54.114.0
-416 114.50.116.2 122.50.115.0 148.73.112.0 161.73.111.0 163.50.113.1
-483 115.113.111.1
-464 115.101.124.0
+399 112.91.90.0 261.91.81.1 285.91.81.5 303.91.84.2 400.91.87.3 466.91.81.9
+475 112.115.109.2
+241 112.0.118.0 118.0.118.0 239.1.111.1 291.1.111.1 344.1.111.1
+478 114.54.112.3 284.54.114.0
+433 114.50.116.2 122.50.115.0 148.73.112.0 161.73.111.0 163.50.113.1
+500 115.113.111.1
+481 115.101.124.0
 250 116.0.116.1 118.0.116.1 134.0.116.1
-307 117.43.122.1
+307 117.43.122.1 349.43.124.0
 318 118.48.124.0 134.48.124.0 215.48.124.0 230.48.124.0 251.48.124.0
-336 119.116.125.0
-471 120.49.115.0 187.49.115.0 475.116.105.1
-447 121.117.111.2 448.117.116.0
-462 124.54.116.0 454.54.117.0
-437 124.7.119.0 189.7.117.0 462.7.119.1 486.85.115.1 489.121.123.1 502.7.119.0
-440 125.12.115.2 439.137.112.0 499.12.115.1 500.12.115.2
-454 126.118.108.0 160.118.108.1 474.158.101.6
-443 126.65.112.0 438.65.112.0 496.65.110.1
-231 129.41.112.0 228.51.115.0 247.41.107.1 254.51.114.1 329.41.107.5 344.41.107.2 363.51.114.1
-257 130.75.113.1 165.75.103.8 307.79.92.8 460.75.115.0
+353 119.116.125.0
+488 120.49.115.0 187.49.115.0 344.116.106.1 492.116.105.1
+464 121.117.111.2 465.117.116.0
+479 124.54.116.0 471.54.117.0
+454 124.7.119.0 189.7.117.0 479.7.119.1 503.85.115.1 506.121.123.1 519.7.119.0
+457 125.12.115.2 456.137.112.0 516.12.115.1 517.12.115.2
+471 126.118.108.0 160.118.108.1 491.159.101.6
+460 126.65.112.0 455.65.112.0 513.65.110.1
+231 129.41.112.0 228.51.115.0 247.41.107.1 254.51.114.1 329.41.107.5 342.51.114.1 361.41.107.2 380.51.114.1
+257 130.75.113.1 165.75.103.8 307.79.92.8 477.75.115.0
 301 132.36.86.8 198.36.95.0 202.46.98.2 229.36.86.5 244.36.92.4 293.36.95.1
-229 132.11.102.3 168.11.102.1 311.11.102.3 477.11.105.0
-288 138.120.103.2 154.123.117.2 289.120.111.2 343.120.105.1
-361 145.2.93.3 199.138.88.1
-267 145.53.103.5 184.53.99.1 439.53.106.2
-499 146.96.119.3
-362 147.121.109.0 242.110.89.2 246.110.85.0 316.58.81.2 458.110.85.9
-409 149.62.98.0 232.142.81.7 278.142.87.1 282.62.89.1 303.142.81.1
-495 150.99.108.3 185.131.117.1 496.99.103.2
-414 151.67.100.5 156.67.100.6 316.67.105.1
-280 151.98.115.0 383.12.120.1 473.12.120.1 499.98.111.3
-442 153.77.106.0 203.77.106.0 254.15.110.0
+229 132.11.102.3 168.11.102.1 311.11.102.3 494.11.105.0
+288 138.120.103.2 154.123.117.2 289.120.111.2 360.120.105.1
+378 145.2.93.3 199.138.88.1
+267 145.53.103.5 184.53.99.1 456.53.106.2
+516 146.96.119.3
+379 147.121.109.0 242.110.89.2 246.110.85.0 316.58.81.2 475.110.85.9
+426 149.62.98.0 232.142.81.7 278.142.87.1 282.62.89.1 303.142.81.1
+512 150.99.108.3 185.131.117.1 513.99.103.2
+431 151.67.100.5 156.67.100.6 316.67.105.1
+280 151.98.115.0 400.12.120.1 490.12.120.1 516.98.111.3
+459 153.77.106.0 203.77.106.0 254.15.110.0
 271 153.83.109.1 192.83.110.1 203.83.109.2
-386 154.124.116.0 178.124.113.9 196.124.107.1 335.124.116.5
-264 155.52.104.1 179.52.91.2 240.52.91.7 243.52.90.4 265.52.105.0 335.52.99.2
-370 157.103.80.0 202.98.93.2 210.103.77.1 211.103.77.1 281.47.85.0 294.103.81.0 303.62.76.0 371.47.82.6 372.47.85.3 409.62.76.0 412.103.78.0
-384 158.61.94.8 240.61.90.0 290.61.97.5 341.61.101.1 446.61.102.0
-308 159.125.100.0 300.88.110.0 332.88.109.1 410.88.109.1
-342 162.120.119.3
-470 164.79.109.2 175.79.109.0 187.49.112.2 471.49.113.1
-479 165.60.112.2 454.135.119.0 460.60.114.0 474.135.120.0
-438 165.77.120.2 278.77.124.1
-473 168.126.109.0
-290 170.128.115.1 172.52.113.1 490.107.111.1
+403 154.124.116.0 178.124.113.9 196.124.107.1 352.124.116.5
+264 155.52.104.1 179.52.91.2 240.52.91.7 243.52.90.4 265.52.105.0 352.52.99.2
+387 157.103.80.0 202.98.93.2 210.103.77.1 211.103.77.1 281.47.85.0 294.103.81.0 303.62.76.0 388.47.82.6 389.47.85.3 426.62.76.0 429.103.78.0
+401 158.61.94.8 240.61.90.0 290.61.97.5 358.61.101.1 463.61.102.0
+308 159.125.100.0 300.88.110.0 332.88.109.1 347.88.109.1 427.88.109.1
+359 162.120.119.3
+487 164.79.109.2 175.79.109.0 187.49.112.2 488.49.113.1
+496 165.60.112.2 471.135.119.0 477.60.114.0 491.135.120.0
+455 165.77.120.2 278.77.124.1
+490 168.126.109.0
+290 170.128.115.1 172.52.113.1 349.52.114.0 507.107.111.1
 302 170.128.111.3 215.81.101.0 265.81.99.2
-456 174.55.113.2 451.55.116.0
-398 175.129.98.10 317.129.101.0 336.129.109.0
-397 179.87.101.2 288.87.98.4 446.156.105.1 455.87.103.0 488.87.98.5
-289 180.105.119.4 342.120.114.4 490.105.124.1
-444 184.15.119.0 188.15.118.0 484.15.119.0
-448 185.117.119.0 479.117.123.0
-492 188.132.115.2
-340 189.133.120.2
-481 191.63.116.0
-436 192.112.114.1 446.83.121.0
-286 194.135.111.4 284.147.81.0 415.135.87.0 480.135.95.2
-475 196.91.113.2
-372 197.68.97.3 280.68.99.1 281.68.97.1 416.68.99.2 467.68.101.0
-396 198.87.66.6 381.87.64.8
-381 198.87.73.3 288.87.95.2 397.87.79.18 398.87.73.5 488.87.92.5
-428 199.68.77.3 319.75.65.0
-356 200.18.86.1 228.16.80.3 291.18.86.1 321.16.81.2 424.1.76.1
-393 201.0.75.1 299.5.85.1
-402 201.1.80.4 332.1.81.1 382.1.78.2
-426 202.98.79.1 371.47.72.6
-360 202.2.81.1 351.47.57.0 361.2.58.6 362.2.61.4 363.2.76.6 370.2.66.0 430.2.70.3 433.2.65.8
-227 202.25.104.2 228.25.92.4 229.25.92.2 230.25.92.3 231.25.101.5 293.25.97.2 295.25.96.7 297.25.94.3 323.25.96.2 331.25.92.3 415.25.96.2
-408 205.55.107.1 275.55.95.5 306.55.96.1 456.55.97.0 495.55.98.3
-389 208.0.54.5 388.0.54.4
-208 209.13.74.6 325.13.73.8 332.13.86.2 347.13.72.0 361.13.72.13 424.13.68.1
-401 210.30.70.2 330.9.74.3 331.9.73.5 368.30.67.5 402.9.73.0 422.9.73.3 424.9.78.0
-210 211.13.89.3 212.13.89.4 215.13.91.2 253.58.86.0 283.58.88.0 303.13.89.4 316.58.84.0 378.58.86.2 379.109.83.0 412.109.79.4 442.109.81.1 500.35.98.1
-410 211.3.83.2 215.3.83.1 253.3.84.1 476.151.94.0
-390 214.141.62.1 357.88.72.6 375.88.75.0 423.88.71.1
-355 214.23.92.1 216.23.92.2 217.23.73.0 403.37.78.4 410.23.92.1 423.23.73.4
-375 214.23.87.4 215.3.76.6 220.23.91.0 238.23.85.0 300.3.97.0 302.3.93.3 304.3.95.0 332.3.76.4 371.3.81.0 376.23.83.3 410.3.82.0
-348 217.23.69.0 349.21.71.1 350.23.66.4 354.150.52.0 362.23.66.3
-391 219.14.68.5 355.14.63.3 420.89.59.3
+473 174.55.113.2 468.55.116.0
+415 175.129.98.10 317.129.101.0 334.31.81.2 353.129.109.0
+414 179.87.101.2 288.87.98.4 463.157.105.1 472.87.103.0 505.87.98.5
+289 180.105.119.4 359.120.114.4 507.105.124.1
+461 184.15.119.0 188.15.118.0 501.15.119.0
+465 185.117.119.0 496.117.123.0
+509 188.132.115.2
+357 189.133.120.2
+498 191.63.116.0
+453 192.112.114.1 463.83.121.0
+286 194.135.111.4 284.147.81.0 432.135.87.0 497.135.95.2
+492 196.91.113.2
+389 197.68.97.3 280.68.99.1 281.68.97.1 340.68.99.1 433.68.99.2 484.68.101.0
+413 198.87.66.6 398.87.64.8
+398 198.87.73.3 288.87.95.2 414.87.79.18 415.87.73.5 505.87.92.5
+445 199.68.77.3 319.75.65.0
+373 200.18.86.1 228.16.80.3 291.18.86.1 321.16.81.2 441.1.76.1
+410 201.0.75.1 299.5.85.1
+419 201.1.80.4 332.1.81.1 399.1.78.2
+443 202.98.79.1 388.47.72.6
+377 202.2.81.1 368.47.57.0 378.2.58.6 379.2.61.4 380.2.76.6 387.2.66.0 447.2.70.3 450.2.65.8
+227 202.25.104.2 228.25.92.4 229.25.92.2 230.25.92.3 231.25.101.5 293.25.97.2 295.25.96.7 297.25.94.3 323.25.96.2 331.25.92.3 432.25.96.2
+425 205.55.107.1 275.55.95.5 306.55.96.1 473.55.97.0 512.55.98.3
+406 208.0.54.5 405.0.54.4
+208 209.13.74.6 325.13.73.8 332.13.86.2 364.13.72.0 378.13.72.13 441.13.68.1
+418 210.30.70.2 330.9.74.3 331.9.73.5 385.30.67.5 419.9.73.0 439.9.73.3 441.9.78.0
+210 211.13.89.3 212.13.89.4 215.13.91.2 253.58.86.0 283.58.88.0 303.13.89.4 316.58.84.0 395.58.86.2 396.109.83.0 429.109.79.4 459.109.81.1 517.35.98.1
+427 211.3.83.2 215.3.83.1 253.3.84.1 493.152.94.0
+407 214.141.62.1 374.88.72.6 392.88.75.0 440.88.71.1
+372 214.23.92.1 216.23.92.2 217.23.73.0 346.27.83.8 420.37.78.4 427.23.92.1 440.23.73.4
+392 214.23.87.4 215.3.76.6 220.23.91.0 238.23.85.0 300.3.97.0 302.3.93.3 304.3.95.0 332.3.76.4 388.3.81.0 393.23.83.3 427.3.82.0
+365 217.23.69.0 366.21.71.1 367.23.66.4 371.151.52.0 379.23.66.3
+408 219.14.68.5 372.14.63.3 437.89.59.3
 325 219.43.82.3 234.36.97.1 298.43.86.6 319.43.86.6
-352 219.92.93.0 220.92.94.0 221.92.90.4 305.92.94.0 311.92.90.2 347.43.77.0
+369 219.92.93.0 220.92.94.0 221.92.90.4 305.92.94.0 311.92.90.2 364.43.77.0
 219 220.19.86.4 223.41.94.1 226.19.86.2
-300 221.1.117.1 247.1.118.0 329.1.118.0
-351 226.36.81.4
+300 221.1.117.1 247.1.118.0 329.1.118.0 344.1.116.1 347.88.111.0
+368 226.36.81.4
 333 228.16.84.7 321.16.84.5 323.20.94.1
 221 228.37.103.0
 171 230.93.123.0
-292 230.93.119.3 252.14.102.3 297.10.108.0 312.10.106.2 318.93.118.3 332.14.101.3 483.10.106.2
-176 232.113.123.0 241.113.123.2 473.113.123.0
-213 233.81.92.1 284.81.92.4 285.96.87.4 286.148.73.4 315.38.98.2 316.38.97.0 363.81.92.4 393.81.92.2 404.38.97.3
-326 233.143.94.0 253.88.106.0 293.143.93.1 312.143.91.3 412.88.106.0 440.88.106.0
+292 230.93.119.3 252.14.102.3 297.10.108.0 312.10.106.2 318.93.118.3 332.14.101.3 500.10.106.2
+176 232.113.123.0 241.113.123.2 490.113.123.0
+213 233.81.92.1 284.81.92.4 285.96.87.4 286.148.73.4 315.38.98.2 316.38.97.0 380.81.92.4 410.81.92.2 421.38.97.3
+326 233.143.94.0 253.88.106.0 293.143.93.1 312.143.91.3 339.143.89.4 429.88.106.0 457.88.106.0
 317 236.41.118.0
-376 238.99.87.4 278.93.92.1 300.93.92.3 304.107.76.6 417.93.94.0
-404 240.49.78.1 272.40.90.4 315.38.100.0 327.40.90.3 363.38.100.0 405.40.90.4
-366 246.113.82.2 272.113.82.4 417.113.92.1 463.113.94.0 483.113.93.1
+393 238.99.87.4 278.93.92.1 300.93.92.3 304.107.76.6 434.93.94.0
+421 240.49.78.1 272.40.90.4 315.38.100.0 327.40.90.3 380.38.100.0 422.40.90.4
+383 246.113.82.2 272.113.82.4 434.113.92.1 480.113.94.0 500.113.93.1
 324 250.9.124.0
 315 254.21.108.0
-364 255.69.66.5 259.69.68.0 365.69.58.4 393.69.51.2 427.153.50.0
-431 258.6.67.4 396.6.54.2 428.6.54.0
-433 267.83.91.1 470.83.88.1
-430 271.53.88.1 403.77.97.0
-502 271.145.115.1
-365 272.40.87.2 327.40.84.5 366.40.74.7 404.40.80.9 405.40.80.9 406.40.69.4
-412 273.109.90.4 379.109.84.5 442.109.84.5
-385 274.86.98.2 438.154.85.0 454.154.85.2
-184 279.146.101.1 441.146.105.1 475.40.108.0 491.146.101.6
+381 255.69.66.5 259.69.68.0 382.69.58.4 410.69.51.2 444.154.50.0
+448 258.6.67.4 413.6.54.2 445.6.54.0
+450 267.83.91.1 487.83.88.1
+447 271.53.88.1 342.77.93.0 420.77.97.0
+519 271.145.115.1
+382 272.40.87.2 327.40.84.5 383.40.74.7 421.40.80.9 422.40.80.9 423.40.69.4
+429 273.109.90.4 396.109.84.5 459.109.84.5
+402 274.86.98.2 455.155.85.0 471.155.85.2
+184 279.146.101.1 458.146.105.1 492.40.108.0 508.146.101.6
 296 285.26.102.1 310.26.102.2
-341 290.142.121.1
-434 294.101.94.0 417.101.88.0 463.101.88.5
-235 295.22.108.3 296.22.114.0 299.22.112.2
-453 302.128.118.0
-192 310.75.121.2 317.75.121.0 460.75.120.0
+358 290.142.121.1
+451 294.101.94.0 434.101.88.0 480.101.88.5
+235 295.22.108.3 296.22.114.0 299.22.112.2 339.22.108.6 345.22.108.1
+470 302.128.118.0
+192 310.75.121.2 317.75.121.0 477.75.120.0
 298 316.41.100.0
-357 326.143.83.4
-194 329.134.122.0 499.134.125.1
-459 334.115.113.3
-175 336.110.122.0
-466 340.77.118.1
-405 344.40.99.3 345.40.106.0 451.40.95.7
-392 346.29.59.0 355.29.61.0 362.29.59.1 393.29.54.7
-394 347.149.48.0 388.149.49.4 432.149.49.2
-387 348.43.58.7
-388 354.18.66.1
-427 365.82.56.1
-419 402.36.76.1
-446 417.74.114.0
-467 418.29.111.1
-420 422.89.71.1 424.38.73.0
-432 423.126.56.1 425.98.52.0
-425 426.7.67.4
-496 436.99.125.0
-497 444.155.108.3 484.15.99.3
-435 444.15.112.4 448.15.112.2 450.83.124.1
-187 450.83.126.0
-441 451.65.117.0
-174 458.66.125.0
-168 460.21.125.1
-191 468.98.126.0 484.98.125.0 487.98.125.0
-170 476.106.124.0
-450 477.97.116.0
-186 484.60.120.1
-147 485.115.117.0
-488 489.108.111.0
-465 496.3.115.0`,
+374 326.143.83.4 339.143.82.5
+194 329.134.122.0 516.134.125.1
+514 336.15.99.2 461.156.108.3 501.15.99.3
+476 351.115.113.3
+175 353.110.122.0
+483 357.77.118.1
+422 361.40.99.3 362.40.106.0 468.40.95.7
+409 363.29.59.0 372.29.61.0 379.29.59.1 410.29.54.7
+411 364.150.48.0 405.150.49.4 449.150.49.2
+404 365.43.58.7
+405 371.18.66.1
+444 382.82.56.1
+436 419.36.76.1
+463 434.74.114.0
+484 435.29.111.1
+437 439.89.71.1 441.38.73.0
+449 440.126.56.1 442.98.52.0
+442 443.7.67.4
+513 453.99.125.0
+452 461.15.112.4 465.15.112.2 467.83.124.1
+187 467.83.126.0
+458 468.65.117.0
+174 475.66.125.0
+168 477.21.125.1
+191 485.98.126.0 501.98.125.0 504.98.125.0
+170 493.106.124.0
+467 494.97.116.0
+186 501.60.120.1
+147 502.115.117.0
+505 506.108.111.0
+482 513.3.115.0`,
 zeros: `14.13 21.02 25.01 30.42 32.94 37.59 40.92 43.33 48.01 49.77 52.97 56.45 59.35 60.83 65.11 67.08 69.55 72.07 75.70 77.14
 79.34 82.91 84.74 87.43 88.81 92.49 94.65 95.87 98.83 101.32 103.73 105.45 107.17 111.03 111.87 114.32 116.23 118.79 121.37 122.95
 124.26 127.52 129.58 131.09 133.50 134.76 138.12 139.74 141.12 143.11 146.00 147.42 150.05 150.93 153.02 156.11 157.60 158.85 161.19 163.03

@@ -7,7 +7,6 @@ Copyright 2015 The El Messiri Project Authors (https://github.com/Gue3bara/El-Me
 Copyright 2016 The Rokkit Project Authors (https://github.com/googlefonts/RokkittFont)
 Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
 Copyright 2018 The Staatliches Project Authors (https://github.com/googlefonts/staatliches)
-Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
 Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
 Copyright 2020 The Besley Project Authors (https://github.com/indestructible-type/Besley)
 Copyright 2020 The Libre Franklin Project Authors (https://github.com/googlefonts/Libre-Franklin)

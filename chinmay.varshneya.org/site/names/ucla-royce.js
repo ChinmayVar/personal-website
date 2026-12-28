@@ -30,7 +30,7 @@ void main(){vec2 p=(vec2(v.x,1.-v.y)*S-V.xy)/V.z;float kind=0.;// for what moves
  // the sky, only where it shows or lies as haze before the hills
  if(cov<1.||far>0){el=degrees(asin(rd.z));az=degrees(atan(rd.x,rd.y));float sx=(az-39.)/60.*(16./17.)+.5/17.;sky=texture(K,vec2(sx,sqrt(clamp((el+.6)/13.6,0.,1.))*(47./48.)+.5/48.)).rgb;hz=texture(K,vec2(sx,.313)).rgb;}
  // high thin cloud, drawn out by the wind up there: white by day, last to glow after the sun has gone
- vec3 col=sky;if(cov<1.&&el>.5&&nt<.98){vec2 c=vec2(az*.055+t*.0016,0.)+vec2(el*.10,30./(el+9.));float m=smoothstep(.40,.86,texture(LM,vec2(1.-abs(1.-mod(c.x/8.,2.)),(c.y-1.3)/1.9)).g)*smoothstep(.5,5.,el);
+ vec3 col=sky;if(cov<1.&&el>.5&&nt<.98){vec2 c=vec2(az*.055+t*.0016,0.)+vec2(el*.10,30./(el+9.));float m=smoothstep(.40,.86,texture(LM,vec2(1.-abs(1.-mod(c.x/8.,2.)),abs(c.y-1.3)/1.9)).g)*smoothstep(.5,5.,el);
   vec3 lt=(S5[0]+S5[3])*.30+En[0]*.105+Eb*.05;col=mix(col,max(col*1.02,lt),m*.62);}
  if(cov>0.){vec3 al=lin(ah);vec4 n=texture(N,ul),a=texture(U1,ul),s4=texture(U3,ul),b4=texture(U4,ul);vec3 nr=n.xyz*2.-1.;float fz=n.w,lq=min(1.,lf*1.2),ao=mix(a.r,.34+.66*a.r,lq);
   vec4 tr=texture(TS,v);if((lf>.02||lm>0.&&abs(fz-.5)>.12)&&lf<.95){vec2 e=1.25/vec2(textureSize(TS,0));tr=max(tr,max(max(texture(TS,v+e),texture(TS,v-e)),max(texture(TS,v+vec2(e.x,-e.y)),texture(TS,v+vec2(-e.x,e.y)))));}tr=mix(tr,vec4(1.),min(lf,1.));vec3 L=vec3(0),wp=O+rd*(40./(max(texture(DP,uv).r,.01)*dot(rd,D)));if(Eb.r>1e-5)spans(ul);for(int i=0;i<5;i++)if(float(i)<ns_&&En[i].r>.0005){float k=(i<4?tr[i]:1.)*(max(0.,dot(nr,sn[i]))*(1.-.35*fz)+.30*fz);if(k>.003)k*=mix(sunny(Tn[i]),1.,.28*lq);if(k>.003)L+=En[i]*.31831*k*leafy(wp,sn[i]);}
